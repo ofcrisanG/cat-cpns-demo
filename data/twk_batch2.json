@@ -1,0 +1,162 @@
+[
+  {
+    "id": "twk-021",
+    "category": "TWK",
+    "subtopic": "Integritas (Gratifikasi & Prosedur Resmi)",
+    "type": "generated_hots",
+    "question": "Seusai menyelesaikan pemeriksaan dokumen pengadaan sesuai jadwal, seorang penyedia jasa memberikan voucer belanja elektronik senilai Rp750.000 melalui pesan pribadi kepada Anda. Ia menegaskan voucer tersebut hanya bentuk terima kasih atas pelayanan cepat tanpa syarat apa pun. Sikap paling tepat yang mencerminkan integritas ASN adalah...",
+    "options": [
+      { "key": "A", "text": "Menerima voucer tersebut karena bukan uang tunai dan nilainya tidak memengaruhi hasil pemeriksaan." },
+      { "key": "B", "text": "Menolaknya dengan santun, dan apabila pemberian tidak dapat ditolak langsung, segera melaporkannya kepada Unit Pengendali Gratifikasi (UPG) atau KPK." },
+      { "key": "C", "text": "Membagikan voucer tersebut kepada staf honorer yang membutuhkan agar tetap memberi manfaat sosial." },
+      { "key": "D", "text": "Menukarkannya menjadi barang kebutuhan kantor lalu mencatatnya secara lisan di grup tim." },
+      { "key": "E", "text": "Membiarkan voucer tersebut kedaluwarsa tanpa perlu memberi tahu siapa pun agar tidak memperpanjang masalah." }
+    ],
+    "answer": "B",
+    "explanation": "Voucer elektronik tetap termasuk gratifikasi yang berhubungan dengan jabatan meski tidak berupa uang tunai. Opsi C dan D merupakan jebakan perilaku mulia yang tetap melanggar aturan karena penerima mengambil/mengalihkan gratifikasi tanpa pelaporan resmi. Opsi B tepat karena menolak santun dan melapor ke UPG/KPK."
+  },
+  {
+    "id": "twk-022",
+    "category": "TWK",
+    "subtopic": "Integritas (Whistleblowing System)",
+    "type": "generated_hots",
+    "question": "Saat merekap bukti pertanggungjawaban kegiatan, Anda menemukan indikasi penggelembungan harga pada beberapa kuitansi yang disetujui oleh pejabat senior di unit kerja Anda. Seluruh bukti pembanding sudah Anda pegang secara lengkap. Langkah paling tepat untuk menjaga integritas tanpa merusak tata kelola instansi adalah...",
+    "options": [
+      { "key": "A", "text": "Mengunggah salinan kuitansi tersebut ke media sosial anonim agar mendapat tekanan publik sehingga cepat ditindaklanjuti." },
+      { "key": "B", "text": "Mengajak rekan-rekan satu ruangan membuat petisi penolakan terhadap pejabat senior tersebut di kantor." },
+      { "key": "C", "text": "Melaporkan temuan beserta bukti terverifikasi melalui saluran pengaduan resmi (Whistleblowing System) atau APIP sesuai prosedur." },
+      { "key": "D", "text": "Menyimpan bukti tersebut sebagai arsip pribadi dan hanya membukanya apabila nanti terjadi pemeriksaan mendadak." },
+      { "key": "E", "text": "Mengubah nominal laporan keuangan secara diam-diam agar sesuai dengan harga pasar sebenarnya tanpa sepengetahuan atasan." }
+    ],
+    "answer": "C",
+    "explanation": "Dalam etika integritas birokrasi, pelaporan dugaan korupsi harus berbasis bukti dan ditempuh lewat saluran resmi (WBS/APIP/Inspektorat). Opsi A dan B adalah jebakan 'aksi heroik' yang melompati prosedur serta berisiko melanggar kerahasiaan dokumen dinas, sedangkan D pasif dan E melampaui kewenangan."
+  },
+  {
+    "id": "twk-023",
+    "category": "TWK",
+    "subtopic": "Integritas (9 Nilai Antikorupsi KPK)",
+    "type": "generated_hots",
+    "question": "Menjelang akhir tahun anggaran, seorang ketua tim memilih tetap mengenakan pakaian kerja sederhana dan menolak fasilitas menginap di hotel mewah selama kunjungan dinas di luar kota, melainkan menginap di penginapan yang sesuai standar biaya serta membatalkan agenda makan bersama di luar ketentuan SPPD. Sikap tersebut paling tepat mencerminkan nilai antikorupsi...",
+    "options": [
+      { "key": "A", "text": "Berani dan peduli" },
+      { "key": "B", "text": "Sederhana dan disiplin" },
+      { "key": "C", "text": "Mandiri dan kerja keras" },
+      { "key": "D", "text": "Adil dan tanggung jawab" },
+      { "key": "E", "text": "Peduli dan mandiri" }
+    ],
+    "answer": "B",
+    "explanation": "Hidup tidak berlebih-lebihan dan menolak fasilitas mewah merupakan cerminan nilai sederhana (kelompok etos kerja), sedangkan kepatuhan ketat terhadap standar biaya dan ketentuan SPPD merupakan cerminan nilai disiplin (kelompok inti)."
+  },
+  {
+    "id": "twk-024",
+    "category": "TWK",
+    "subtopic": "Integritas (Konflik Kepentingan)",
+    "type": "generated_hots",
+    "question": "Anda ditunjuk menjadi anggota panitia seleksi pengadaan jasa katering di instansi. Pada hari penutupan pendaftaran, Anda mengetahui bahwa salah satu perusahaan peserta yang lolos administrasi merupakan milik sepupu kandung Anda sendiri. Tindakan paling berintegritas yang harus Anda lakukan adalah...",
+    "options": [
+      { "key": "A", "text": "Tetap menilai secara objektif dan berjanji tidak akan memberi tahu panitia lain agar proses seleksi berjalan tenang." },
+      { "key": "B", "text": "Meminta sepupu Anda memundurkan diri secara diam-diam tanpa melapor kepada ketua panitia." },
+      { "key": "C", "text": "Melaporkan potensi konflik kepentingan tersebut secara tertulis kepada ketua panitia dan menyatakan mundur dari penilaian peserta terkait." },
+      { "key": "D", "text": "Tetap ikut menilai dengan memberikan skor lebih rendah kepada perusahaan sepupu agar terhindar dari tudingan nepotisme." },
+      { "key": "E", "text": "Menyerahkan dokumen penilaian kepada rekan satu tim sambil tetap ikut menentukan pemenang akhir." }
+    ],
+    "answer": "C",
+    "explanation": "Konflik kepentingan wajib diungkapkan secara transparan dan tertulis agar integritas proses tetap terjaga. Opsi A dan D sama-sama menyembunyikan hubungan keluarga (bahkan D tetap tidak adil), sedangkan B dan E tidak menyelesaikan konflik kepentingan secara prosedural."
+  },
+  {
+    "id": "twk-025",
+    "category": "TWK",
+    "subtopic": "Bahasa Indonesia (Kalimat Efektif)",
+    "type": "generated_hots",
+    "question": "Perhatikan draf kalimat nota dinas berikut: \"Demi untuk meningkatkan mutu dari para pegawai maka instansi mewajibkan pelatihan berkala dan penyusunan evaluasi kinerja secara objektif.\" Perbaikan kalimat tersebut agar efektif dan sejajar adalah...",
+    "options": [
+      { "key": "A", "text": "Demi meningkatkan mutu pegawai, instansi mewajibkan pelatihan berkala dan menyusun evaluasi kinerja secara objektif." },
+      { "key": "B", "text": "Demi meningkatkan mutu pegawai, instansi mewajibkan pelatihan berkala dan penyusunan evaluasi kinerja secara objektif." },
+      { "key": "C", "text": "Demi untuk meningkatkan mutu pegawai, instansi mewajibkan pelatihan berkala dan penyusunan evaluasi kinerja secara objektif." },
+      { "key": "D", "text": "Demi meningkatkan mutu para pegawai maka instansi mewajibkan pelatihan berkala dan penyusunan evaluasi kinerja secara objektif." },
+      { "key": "E", "text": "Untuk meningkatkan mutu dari pegawai, instansi mewajibkan pelatihan berkala dan penyusunan evaluasi kinerja secara objektif." }
+    ],
+    "answer": "B",
+    "explanation": "Kalimat awal memiliki empat cacat: pleonasme 'demi untuk', preposisi mubazir 'dari', jamak ganda 'para pegawai' (dalam konteks mutu pegawai secara umum), dan konjungsi intrakalimat 'maka'. Opsi B memperbaiki seluruhnya sekaligus menjaga keparalelan nomina ('pelatihan' dan 'penyusunan'). Opsi A gagal pada keparalelan ('pelatihan' vs 'menyusun')."
+  },
+  {
+    "id": "twk-026",
+    "category": "TWK",
+    "subtopic": "Bahasa Indonesia (EYD Edisi V)",
+    "type": "generated_hots",
+    "question": "Penulisan kata berimbuhan dan gabungan kata yang seluruhnya sesuai dengan kaidah EYD Edisi V terdapat pada kalimat...",
+    "options": [
+      { "key": "A", "text": "Panitia sedang mensosialisasikan jadwal baru dan mengkonfirmasi kehadiran seluruh peserta." },
+      { "key": "B", "text": "Dokumen kerja sama itu telah di tandatangani oleh kepala dinas pada hari Senin lalu." },
+      { "key": "C", "text": "Petugas harus mentaati aturan baru serta mempertanggung jawabkan laporan keuangan tepat waktu." },
+      { "key": "D", "text": "Tim teknis menyosialisasikan aplikasi baru dan mengonfirmasi bahwa berita acara telah ditandatangani." },
+      { "key": "E", "text": "Seluruh pegawai wajib merubah kata sandi akun dinas dan menyebar luaskan panduan keamanan siber." }
+    ],
+    "answer": "D",
+    "explanation": "Sesuai kaidah peluluhan KTSP dan penulisan gabungan kata EYD V: 'menyosialisasikan' (s luluh), 'mengonfirmasi' (k luluh), dan 'ditandatangani' (gabungan kata berkonfiks di-...-i ditulis serangkai). Opsi A (mensosialisasikan, mengkonfirmasi), B (di tandatangani), C (mentaati, mempertanggung jawabkan), dan E (merubah—seharusnya mengubah, menyebar luaskan—seharusnya menyebarluaskan) tidak baku."
+  },
+  {
+    "id": "twk-027",
+    "category": "TWK",
+    "subtopic": "Bahasa Indonesia (Diksi & Kohesi)",
+    "type": "generated_hots",
+    "question": "Bacalah kalimat berikut: \"Penerapan sistem pemerintahan berbasis elektronik di daerah terpencil merupakan langkah fundamental untuk memangkas kesenjangan akses layanan publik.\" Kata yang paling tepat untuk menggantikan kata 'fundamental' sesuai konteks kalimat tersebut adalah...",
+    "options": [
+      { "key": "A", "text": "Sementara" },
+      { "key": "B", "text": "Mendasar" },
+      { "key": "C", "text": "Sekunder" },
+      { "key": "D", "text": "Opsional" },
+      { "key": "E", "text": "Komplementer" }
+    ],
+    "answer": "B",
+    "explanation": "Dalam konteks kalimat tersebut, kata 'fundamental' berarti bersifat dasar, pokok, atau sangat penting sehingga padanan paling tepat adalah 'mendasar'. Opsi lainnya (sementara, sekunder, opsional, komplementer) justru menurunkan urgensi peran kebijakan tersebut."
+  },
+  {
+    "id": "twk-028",
+    "category": "TWK",
+    "subtopic": "Bahasa Indonesia (Kepaduan Paragraf)",
+    "type": "generated_hots",
+    "question": "Cermati paragraf berikut: (1) Transformasi layanan arsip digital mempercepat pencarian dokumen hingga tiga kali lebih singkat dibanding penyimpanan manual. (2) Selain hemat ruang penyimpanan fisik, sistem ini juga memudahkan pelacakan riwayat revisi setiap berkas. (3) Namun, pegawai tetap perlu rutin melakukan pencadangan data ke peladen aman agar terhindar dari risiko kehilangan dokumen. (4) Banyak pegawai gemar membeli peralatan tulis kantor berwarna pastel untuk mempercantik meja kerja mereka. (5) Dengan tata kelola yang konsisten, efisiensi birokrasi dapat terjaga secara berkelanjutan. Kalimat sumbang yang mengganggu kepaduan paragraf tersebut adalah kalimat nomor...",
+    "options": [
+      { "key": "A", "text": "(1)" },
+      { "key": "B", "text": "(2)" },
+      { "key": "C", "text": "(3)" },
+      { "key": "D", "text": "(4)" },
+      { "key": "E", "text": "(5)" }
+    ],
+    "answer": "D",
+    "explanation": "Gagasan utama paragraf membahas manfaat, mitigasi risiko, dan keberlanjutan layanan arsip digital. Kalimat (4) menyimpang dari topik karena membahas preferensi warna alat tulis meja kerja sehingga merusak kepaduan (koherensi) paragraf."
+  },
+  {
+    "id": "twk-029",
+    "category": "TWK",
+    "subtopic": "Empat Konsensus Kebangsaan (UUD 1945 & Hak-Kewajiban)",
+    "type": "generated_hots",
+    "question": "Pasal 27 ayat (3) UUD 1945 menegaskan bahwa setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara. Kelima pernyataan berikut sama-sama positif. Pernyataan yang secara tepat menunjukkan sisi 'hak' (bukan kewajiban) warga negara dari pasal tersebut adalah...",
+    "options": [
+      { "key": "A", "text": "Mematuhi seluruh peraturan perundang-undangan yang berlaku di lingkungan tempat tinggal." },
+      { "key": "B", "text": "Mendapatkan perlindungan hukum dan rasa aman dari negara selama turut menjaga ketertiban umum." },
+      { "key": "C", "text": "Menjaga kelestarian lingkungan sekitar agar terhindar dari ancaman bencana ekologis." },
+      { "key": "D", "text": "Berpartisipasi dalam kegiatan ronda malam sesuai jadwal giliran di tingkat RT." },
+      { "key": "E", "text": "Melaporkan setiap temuan penyalahgunaan fasilitas umum kepada pihak berwenang." }
+    ],
+    "answer": "B",
+    "explanation": "Soal membedakan dikotomi 'hak' (sesuatu yang diperoleh/didapatkan warga negara dari negara) dan 'kewajiban' (sesuatu yang harus dilakukan warga). Opsi A, C, D, dan E merupakan contoh kewajiban warga negara, sedangkan opsi B adalah hak yang didapatkan dari negara."
+  },
+  {
+    "id": "twk-030",
+    "category": "TWK",
+    "subtopic": "Empat Konsensus Kebangsaan (NKRI & Otonomi Daerah)",
+    "type": "generated_hots",
+    "question": "Dalam penyelenggaraan pemerintahan Negara Kesatuan Republik Indonesia berdasarkan Pasal 18 ayat (2) UUD 1945, pernyataan yang paling tepat mengenai hubungan pemerintah daerah dengan pemerintah pusat adalah...",
+    "options": [
+      { "key": "A", "text": "Pemerintah daerah memiliki kedaulatan penuh layaknya negara bagian yang terpisah dari kebijakan nasional." },
+      { "key": "B", "text": "Pemerintah daerah hanya bertindak sebagai perwakilan tunggal presiden tanpa kewenangan mengatur urusan lokal." },
+      { "key": "C", "text": "Pemerintah daerah mengatur dan mengurus sendiri urusan pemerintahan menurut asas otonomi dan tugas pembantuan." },
+      { "key": "D", "text": "Kepala daerah bertanggung jawab penuh hanya kepada DPRD sehingga terlepas dari pengawasan pemerintah pusat." },
+      { "key": "E", "text": "Seluruh kebijakan layanan publik daerah wajib dirumuskan oleh DPR di tingkat pusat sebelum dilaksanakan." }
+    ],
+    "answer": "C",
+    "explanation": "Pasal 18 ayat (2) UUD 1945 menyatakan pemerintah daerah provinsi, daerah kabupaten, dan kota mengatur dan mengurus sendiri urusan pemerintahan menurut asas otonomi dan tugas pembantuan. Opsi B menjebak dengan istilah 'perwakilan' alih-alih otonomi dan tugas pembantuan, sedangkan A menggambarkan sistem federal."
+  }
+]

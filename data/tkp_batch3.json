@@ -1,0 +1,306 @@
+[
+  {
+    "id": "tkp-027",
+    "category": "TKP",
+    "subtopic": "Pelayanan Publik",
+    "type": "generated_hots",
+    "question": "Anda petugas loket pengaduan layanan air bersih. Seorang warga datang dalam keadaan sangat emosi karena aliran air di rumahnya mati sejak dua hari lalu dan mengaku sudah melapor via telepon tetapi belum mendapat tindak lanjut. Tindakan paling tepat yang Anda lakukan adalah...",
+    "options": [
+      { "key": "A", "text": "Meminta warga tersebut menurunkan nada bicaranya terlebih dahulu sebelum Anda bersedia memeriksa laporan." },
+      { "key": "B", "text": "Mendengarkan keluhannya dengan tenang tanpa menyela, meminta maaf atas ketidaknyamanan yang dialami, segera melacak status tiket laporannya di sistem, lalu berkoordinasi dengan tim teknis agar warga mendapat kepastian jadwal perbaikan." },
+      { "key": "C", "text": "Menjelaskan bahwa petugas teknis sedang sibuk menangani banyak gangguan sehingga warga diminta menunggu dengan sabar." },
+      { "key": "D", "text": "Mencatat ulang keluhannya pada buku agenda manual dan menjanjikan akan segera disampaikan ke bagian terkait." },
+      { "key": "E", "text": "Menyarankan warga untuk langsung mendatangi kantor pusat karena gangguan di wilayahnya bukan wewenang loket Anda." }
+    ],
+    "weights": { "A": 2, "B": 5, "C": 3, "D": 4, "E": 1 },
+    "explanation": "Opsi B (skor 5) tuntas dan berorientasi pelayanan: menenangkan dengan empati, melacak laporan secara faktual di sistem, serta berkoordinasi memberi kepastian jadwal. Opsi D (skor 4) sudah membantu mencatat ulang tetapi belum memberi kepastian tindak lanjut. Opsi C (skor 3) sekadar meminta sabar tanpa solusi. Opsi A (skor 2) defensif dan berisiko memicu konflik. Opsi E (skor 1) melempar tanggung jawab."
+  },
+  {
+    "id": "tkp-028",
+    "category": "TKP",
+    "subtopic": "Pelayanan Publik",
+    "type": "generated_hots",
+    "question": "Menjelang penutupan loket pukul 15.30, masih ada lima warga yang sudah mengambil nomor antrean sebelum batas waktu layanan berakhir. Rekan Anda mengajak segera menutup loket agar bisa pulang tepat waktu. Sikap terbaik Anda adalah...",
+    "options": [
+      { "key": "A", "text": "Mengikuti ajakan rekan karena jam pelayanan loket memang sudah hampir berakhir." },
+      { "key": "B", "text": "Menyarankan kelima warga tersebut mengambil nomor antrean baru pada keesokan paginya." },
+      { "key": "C", "text": "Tetap melayani kelima warga yang telah mengambil nomor antrean sesuai ketentuan hingga tuntas dengan sikap ramah, sambil berkoordinasi singkat agar rekan yang bertugas bergantian membantu percepatan." },
+      { "key": "D", "text": "Melayani mereka dengan cepat sambil sesekali mengingatkan bahwa loket seharusnya sudah tutup." },
+      { "key": "E", "text": "Menerima berkas kelima warga tersebut dan meminta mereka datang lagi besok untuk mengambil hasilnya." }
+    ],
+    "weights": { "A": 1, "B": 2, "C": 5, "D": 3, "E": 4 },
+    "explanation": "Opsi C (skor 5) menjunjung hak warga yang sudah terdaftar resmi sebelum jam tutup sekaligus menjaga keramahan dan kerja sama tim. Opsi E (skor 4) masih melayani penerimaan berkas tetapi kurang tuntas dibanding menyelesaikan layanan. Opsi D (skor 3) kurang ramah dan terkesan menggerutu. Opsi B (skor 2) dan A (skor 1) merugikan warga yang sudah patuh prosedur antrean."
+  },
+  {
+    "id": "tkp-029",
+    "category": "TKP",
+    "subtopic": "Pelayanan Publik",
+    "type": "generated_hots",
+    "question": "Seorang teman lama datang ke kantor Anda untuk mengurus surat rekomendasi dan meminta berkasnya didahulukan tanpa melalui antrean karena sedang terburu-buru mengejar jadwal kereta. Tindakan paling tepat yang Anda lakukan adalah...",
+    "options": [
+      { "key": "A", "text": "Mendahulukan berkasnya secara diam-diam agar warga lain di ruang tunggu tidak menyadari." },
+      { "key": "B", "text": "Menolak permintaannya dengan ketus agar ia tidak mengulangi kebiasaan meminta perlakuan khusus." },
+      { "key": "C", "text": "Memintanya menunggu di ruang kerja Anda sambil memproses berkasnya di sela-sela waktu istirahat." },
+      { "key": "D", "text": "Menjelaskan dengan ramah dan tegas bahwa setiap pemohon wajib mengikuti nomor antrean demi keadilan bersama, lalu memeriksa kelengkapan berkasnya lebih awal sesuai alur agar proses saat gilirannya tiba berjalan lancar." },
+      { "key": "E", "text": "Menyuruhnya meminta izin langsung kepada atasan Anda supaya bukan Anda yang disalahkan." }
+    ],
+    "weights": { "A": 1, "B": 3, "C": 2, "D": 5, "E": 4 },
+    "explanation": "Opsi D (skor 5) menegakkan keadilan pelayanan (non-diskriminatif) tanpa bersikap kasar dan tetap memberi bantuan sesuai alur resmi. Opsi E (skor 4) tidak langsung melanggar aturan namun melempar keputusan yang sebenarnya sudah jelas dalam SOP. Opsi B (skor 3) jujur tetapi kurang santun. Opsi C (skor 2) tetap memberi perlakuan khusus. Opsi A (skor 1) melanggar integritas dan keadilan antrean."
+  },
+  {
+    "id": "tkp-030",
+    "category": "TKP",
+    "subtopic": "Jejaring Kerja",
+    "type": "generated_hots",
+    "question": "Dalam sebuah proyek penyusunan sistem layanan bersama, salah satu anggota tim Anda sering terlambat mengumpulkan bagian pekerjaannya sehingga jadwal uji coba tim berisiko mundur. Sebagai sesama anggota tim, sikap terbaik Anda adalah...",
+    "options": [
+      { "key": "A", "text": "Menegurnya secara terbuka di depan forum rapat besar agar ia merasa malu dan lebih disiplin." },
+      { "key": "B", "text": "Mengambil alih seluruh tugasnya secara diam-diam agar jadwal uji coba tidak terganggu." },
+      { "key": "C", "text": "Mengajak rekan tersebut berdiskusi empat mata untuk mengetahui kendalanya, membantu memecahkan hambatan teknis yang relevan, serta menyepakati tenggat antara agar progres tim terpantau bersama." },
+      { "key": "D", "text": "Melaporkan keterlambatannya kepada atasan setiap kali terjadi tanpa pernah mengajaknya berdiskusi." },
+      { "key": "E", "text": "Membiarkannya saja dan tetap fokus mengerjakan bagian tugas Anda sendiri." }
+    ],
+    "weights": { "A": 2, "B": 3, "C": 5, "D": 4, "E": 1 },
+    "explanation": "Opsi C (skor 5) kolaboratif, empatik, dan solutif dengan tetap menjaga tenggat tim melalui komunikasi langsung. Opsi D (skor 4) prosedural tetapi melewatkan koordinasi awal antarrekan. Opsi B (skor 3) menjaga jadwal tetapi tidak menyelesaikan akar masalah dan merusak pembagian beban kerja. Opsi A (skor 2) mempermalukan di forum umum. Opsi E (skor 1) individualistis dan membiarkan risiko gagal tim."
+  },
+  {
+    "id": "tkp-031",
+    "category": "TKP",
+    "subtopic": "Jejaring Kerja",
+    "type": "generated_hots",
+    "question": "Anda ditugaskan menjadi koordinator acara kolaborasi antara instansi Anda dan komunitas pemuda setempat. Beberapa hari sebelum acara, pihak komunitas mengusulkan perubahan format diskusi agar lebih interaktif dan menarik bagi peserta muda. Sikap paling tepat Anda adalah...",
+    "options": [
+      { "key": "A", "text": "Menolak langsung usulan tersebut karena susunan acara sudah ditetapkan oleh panitia internal sejak awal." },
+      { "key": "B", "text": "Menerima seluruh perubahan yang diminta komunitas tanpa mengecek ketersediaan waktu dan anggaran." },
+      { "key": "C", "text": "Mendengarkan usulan komunitas dengan terbuka, mengevaluasi dampaknya terhadap tujuan acara, waktu, dan anggaran bersama tim internal, lalu menyepakati penyesuaian terbaik yang saling menguntungkan." },
+      { "key": "D", "text": "Meminta pihak komunitas menyerahkan proposal tertulis ulang untuk dibahas pada acara tahun depan." },
+      { "key": "E", "text": "Mengizinkan mereka menjalankan format baru tersebut asalkan tidak merepotkan panitia internal." }
+    ],
+    "weights": { "A": 2, "B": 3, "C": 5, "D": 1, "E": 4 },
+    "explanation": "Opsi C (skor 5) terbuka pada sinergi eksternal sekaligus tetap menjaga akuntabilitas waktu, anggaran, dan tujuan acara. Opsi E (skor 4) fleksibel tetapi kurang koordinasi bersama. Opsi B (skor 3) kooperatif tetapi kurang hati-hati terhadap kendala teknis. Opsi A (skor 2) kaku dan menutup ruang kolaborasi. Opsi D (skor 1) menolak kontribusi mitra tanpa alasan objektif."
+  },
+  {
+    "id": "tkp-032",
+    "category": "TKP",
+    "subtopic": "Jejaring Kerja",
+    "type": "generated_hots",
+    "question": "Saat Anda baru menyelesaikan sebuah analisis data penting untuk rapat pimpinan, seorang rekan dari seksi lain meminta data mentah pendukungnya untuk keperluan laporan lintas bidang mereka yang juga mendesak. Langkah terbaik Anda adalah...",
+    "options": [
+      { "key": "A", "text": "Menolak memberikan data karena analisis tersebut hasil kerja keras seksi Anda sendiri." },
+      { "key": "B", "text": "Langsung mengirim seluruh file mentah termasuk catatan pribadi pegawai tanpa memeriksa izin akses datanya." },
+      { "key": "C", "text": "Meminta rekan tersebut menunggu sampai rapat pimpinan selesai bulan depan baru boleh meminjam data." },
+      { "key": "D", "text": "Berkoordinasi dengan atasan atau penanggung jawab data sesuai prosedur berbagi data instansi, lalu segera membagikan data yang relevan secara akurat dan aman agar kedua laporan sama-sama tepat waktu." },
+      { "key": "E", "text": "Mengarahkan rekan tersebut untuk mencari data sendiri dari sumber awal karena Anda sedang sibuk." }
+    ],
+    "weights": { "A": 2, "B": 3, "C": 4, "D": 5, "E": 1 },
+    "explanation": "Opsi D (skor 5) memadukan semangat kolaborasi lintas bidang dengan kepatuhan prosedur tata kelola dan keamanan data. Opsi C (skor 4) hati-hati menjaga momentum tetapi kurang responsif terhadap kebutuhan mendesak mitra. Opsi B (skor 3) kolaboratif tetapi ceroboh terhadap batasan akses data. Opsi A (skor 2) menonjolkan ego sektoral. Opsi E (skor 1) tidak kooperatif."
+  },
+  {
+    "id": "tkp-033",
+    "category": "TKP",
+    "subtopic": "Sosial Budaya",
+    "type": "generated_hots",
+    "question": "Kantor Anda mengadakan jamuan makan bersama untuk menyambut tim dari daerah lain. Panitia secara tidak sengaja hanya menyediakan satu jenis menu yang tidak dapat dikonsumsi oleh beberapa tamu karena pantangan agama dan adat tertentu. Tindakan paling tepat Anda sebagai anggota panitia adalah...",
+    "options": [
+      { "key": "A", "text": "Meminta para tamu tersebut memaklumi karena menu yang tersedia merupakan makanan khas daerah setempat." },
+      { "key": "B", "text": "Segera meminta maaf dengan tulus kepada para tamu, cepat berkoordinasi untuk menyediakan menu alternatif yang sesuai pantangan mereka, serta mencatat kebutuhan diet sebagai standar baku acara berikutnya." },
+      { "key": "C", "text": "Menyampaikan kepada tamu bahwa mereka bisa membeli makanan sendiri di warung sekitar kantor." },
+      { "key": "D", "text": "Meminta maaf kepada tamu tanpa melakukan upaya tambahan karena anggaran konsumsi sudah habis." },
+      { "key": "E", "text": "Mengabaikan masalah tersebut karena sebagian besar tamu lainnya tetap dapat makan dengan nyaman." }
+    ],
+    "weights": { "A": 2, "B": 5, "C": 3, "D": 4, "E": 1 },
+    "explanation": "Opsi B (skor 5) empatik, solutif cepat, menghormati keberagaman keyakinan/adat, sekaligus membangun perbaikan prosedur ke depan. Opsi D (skor 4) sudah sopan meminta maaf namun belum memberi solusi konkret. Opsi C (skor 3) kurang menghargai tamu. Opsi A (skor 2) memaksakan standar lokal tanpa kepekaan budaya. Opsi E (skor 1) abai dan eksklusif."
+  },
+  {
+    "id": "tkp-034",
+    "category": "TKP",
+    "subtopic": "Sosial Budaya",
+    "type": "generated_hots",
+    "question": "Di lingkungan kantor yang majemuk, Anda mendengar beberapa rekan menirukan logat daerah seorang pegawai baru sebagai bahan lelucon saat istirahat. Pegawai baru tersebut tampak tersenyum canggung meski terlihat tidak nyaman. Sikap paling tepat Anda adalah...",
+    "options": [
+      { "key": "A", "text": "Ikut tertawa sebentar agar tidak dianggap kaku oleh rekan-rekan lama." },
+      { "key": "B", "text": "Mengajak rekan-rekan tersebut menghentikan candaan soal logat daerah dengan cara yang halus namun tegas, lalu merangkul pegawai baru itu ke dalam obrolan kerja yang setara." },
+      { "key": "C", "text": "Memarahi rekan-rekan tersebut dengan keras di depan seluruh ruangan." },
+      { "key": "D", "text": "Diam saja di meja kerja dan pura-pura tidak mendengar karena menganggap itu sekadar candaan biasa." },
+      { "key": "E", "text": "Menghampiri pegawai baru tersebut nanti secara terpisah untuk menyuruhnya bersabar." }
+    ],
+    "weights": { "A": 1, "B": 5, "C": 2, "D": 3, "E": 4 },
+    "explanation": "Opsi B (skor 5) menjaga harmoni inklusif secara dewasa: menghentikan perilaku yang tidak etis tanpa memicu keributan, sekaligus melindungi dan merangkul korban candaan. Opsi E (skor 4) sudah empatik tetapi belum menghentikan sumber ketidaknyamanan. Opsi D (skor 3) permisif. Opsi C (skor 2) emosional. Opsi A (skor 1) ikut melanggengkan stereotip."
+  },
+  {
+    "id": "tkp-035",
+    "category": "TKP",
+    "subtopic": "Sosial Budaya",
+    "type": "generated_hots",
+    "question": "Anda ditunjuk memimpin tim penyuluhan kesehatan ke wilayah pesisir dengan kebiasaan masyarakat yang sangat bergantung pada pengobatan tradisional turun-temurun. Sebagian warga awalnya ragu mengikuti program imunisasi pemerintah. Pendekatan terbaik yang Anda terapkan adalah...",
+    "options": [
+      { "key": "A", "text": "Menyampaikan bahwa pengobatan tradisional tidak ilmiah dan meminta warga segera meninggalkannya." },
+      { "key": "B", "text": "Langsung menghentikan program penyuluhan karena merasa warga setempat sulit diberi tahu." },
+      { "key": "C", "text": "Menghargai kearifan lokal yang sudah ada, menggandeng tokoh masyarakat dan tenaga kesehatan setempat untuk berdialog dengan bahasa sederhana, serta menjelaskan manfaat medis imunisasi tanpa merendahkan tradisi warga." },
+      { "key": "D", "text": "Membagikan brosur informasi kesehatan di balai desa lalu menyerahkan sepenuhnya pada keputusan warga." },
+      { "key": "E", "text": "Hanya menyuluh warga yang sudah mau datang tanpa perlu mendekati tokoh masyarakat." }
+    ],
+    "weights": { "A": 2, "B": 1, "C": 5, "D": 3, "E": 4 },
+    "explanation": "Opsi C (skor 5) sangat sensitif secara sosial budaya, menghargai tradisi setempat, merangkul tokoh lokal, dan tetap mencapai tujuan program. Opsi E (skor 4) tetap menjalankan tugas tetapi kurang menjangkau kelompok sasaran utama. Opsi D (skor 3) terlalu pasif. Opsi A (skor 2) arogan dan memicu resistensi. Opsi B (skor 1) menyerah sebelum berusaha."
+  },
+  {
+    "id": "tkp-036",
+    "category": "TKP",
+    "subtopic": "Adaptasi terhadap Perkembangan TIK",
+    "type": "generated_hots",
+    "question": "Anda bertugas mengelola kanal layanan informasi daring instansi. Suatu hari seorang warga mengirimkan tangkapan layar panggilan video yang menyerupai suara dan wajah pimpinan Anda yang meminta sejumlah uang bantuan sosial (indikasi deepfake). Tindakan paling tepat Anda adalah...",
+    "options": [
+      { "key": "A", "text": "Meminta warga tersebut langsung mentransfer uang terlebih dahulu sambil menunggu konfirmasi pimpinan." },
+      { "key": "B", "text": "Segera memverifikasi informasi tersebut kepada pimpinan dan tim keamanan siber/humas, menenangkan warga agar tidak mengirim uang apa pun, lalu membantu menerbitkan klarifikasi resmi agar masyarakat lain tidak menjadi korban." },
+      { "key": "C", "text": "Membalas pesan warga secara singkat bahwa pimpinan tidak mungkin meminta uang tanpa menindaklanjuti lebih jauh." },
+      { "key": "D", "text": "Menyebarkan video tersebut ke grup warga lain untuk menanyakan apakah ada yang mengenal pelaku." },
+      { "key": "E", "text": "Menyarankan warga untuk mencari tahu sendiri kebenaran video tersebut melalui internet." }
+    ],
+    "weights": { "A": 1, "B": 5, "C": 4, "D": 2, "E": 3 },
+    "explanation": "Opsi B (skor 5) cepat memverifikasi fakta, melindungi warga dari kerugian finansial, serta melakukan mitigasi publik melalui klarifikasi resmi. Opsi C (skor 4) sudah membantu warga tersebut tetapi tidak mencegah korban lain. Opsi E (skor 3) lepas tangan. Opsi D (skor 2) memperluas sebaran konten penipuan. Opsi A (skor 1) membahayakan masyarakat."
+  },
+  {
+    "id": "tkp-037",
+    "category": "TKP",
+    "subtopic": "Adaptasi terhadap Perkembangan TIK",
+    "type": "generated_hots",
+    "question": "Unit kerja Anda akan migrasi dari penyimpanan berkas di komputer lokal masing-masing ke sistem kolaborasi berbasis awan (cloud) milik pemerintah. Namun, koneksi internet di ruang kerja sesekali tidak stabil saat jam sibuk. Sikap paling tepat Anda adalah...",
+    "options": [
+      { "key": "A", "text": "Menolak pindah ke sistem awan dan tetap menyimpan seluruh file kerja di flashdisk pribadi." },
+      { "key": "B", "text": "Mendukung migrasi ke sistem resmi, mengusulkan penjadwalan sinkronisasi dan fitur kerja luring (offline) yang aman kepada tim TI agar produktivitas tetap terjaga saat koneksi melambat, serta tetap rutin mencadangkan berkas sesuai kebijakan." },
+      { "key": "C", "text": "Berhenti bekerja setiap kali koneksi internet melambat hingga jaringan kembali cepat." },
+      { "key": "D", "text": "Mengunggah seluruh dokumen dinas ke akun penyimpanan awan pribadi tanpa izin agar lebih lancar." },
+      { "key": "E", "text": "Mengeluhkan lambatnya internet di rapat mingguan tanpa menyampaikan usulan solusi teknis." }
+    ],
+    "weights": { "A": 2, "B": 5, "C": 1, "D": 3, "E": 4 },
+    "explanation": "Opsi B (skor 5) adaptif pada transformasi digital, solutif terhadap kendala teknis, dan tetap patuh kebijakan keamanan data. Opsi E (skor 4) menyampaikan kendala di forum yang benar namun belum memberi solusi. Opsi D (skor 3) melanggar tata kelola penyimpanan data dinas meski berniat agar kerja lancar. Opsi A (skor 2) menolak perubahan dan rawan kehilangan data. Opsi C (skor 1) pasif menghentikan pekerjaan."
+  },
+  {
+    "id": "tkp-038",
+    "category": "TKP",
+    "subtopic": "Adaptasi terhadap Perkembangan TIK",
+    "type": "generated_hots",
+    "question": "Instansi Anda mewajibkan setiap pegawai mengikuti pelatihan mandiri literasi data dan keamanan siber secara daring di sela jam kerja dengan batas penyelesaian dua minggu. Sikap terbaik Anda adalah...",
+    "options": [
+      { "key": "A", "text": "Meminta rekan yang sudah paham mengerjakan kuis pelatihan tersebut dengan akun Anda agar cepat lulus." },
+      { "key": "B", "text": "Membuka video pelatihan di latar belakang sambil mengerjakan tugas lain tanpa menyimak isinya." },
+      { "key": "C", "text": "Menyusun jadwal belajar singkat secara teratur agar tidak mengganggu layanan utama, menyimak materi hingga tuntas, serta mulai menerapkan praktik keamanan data tersebut dalam pekerjaan sehari-hari." },
+      { "key": "D", "text": "Menunda pengerjaan modul hingga hari terakhir batas waktu pengumpulan." },
+      { "key": "E", "text": "Mengerjakan modul secepatnya hanya untuk menggugurkan kewajiban sertifikat." }
+    ],
+    "weights": { "A": 1, "B": 2, "C": 5, "D": 3, "E": 4 },
+    "explanation": "Opsi C (skor 5) menunjukkan kemauan belajar berkelanjutan, manajemen waktu yang baik, serta penerapan nyata kompetensi TIK di tempat kerja. Opsi E (skor 4) menyelesaikan tepat waktu namun orientasinya baru formalitas. Opsi D (skor 3) menunda kewajiban. Opsi B (skor 2) tidak jujur dalam belajar. Opsi A (skor 1) melanggar integritas pribadi dan aturan pelatihan."
+  },
+  {
+    "id": "tkp-039",
+    "category": "TKP",
+    "subtopic": "Profesionalisme",
+    "type": "generated_hots",
+    "question": "Dalam rapat perencanaan proyek, atasan menyetujui konsep kerja yang menurut hitungan teknis Anda memiliki risiko cukup tinggi menyebabkan keterlambatan di bulan depan. Sikap paling profesional yang Anda lakukan adalah...",
+    "options": [
+      { "key": "A", "text": "Langsung membatalkan konsep atasan saat rapat berlangsung dengan nada menyalahkan." },
+      { "key": "B", "text": "Menyampaikan potensi risiko tersebut secara santun dan berbasis data di forum yang tepat disertai alternatif mitigasi, namun tetap melaksanakan keputusan akhir pimpinan secara penuh tanggung jawab." },
+      { "key": "C", "text": "Diam saja saat rapat lalu membicarakan kekurangan konsep tersebut kepada rekan lain seusai rapat." },
+      { "key": "D", "text": "Menjalankan perintah tersebut sambil sengaja membiarkan masalah terjadi agar atasan sadar kesalahannya." },
+      { "key": "E", "text": "Mengungkapkan kekhawatiran secara singkat tanpa membawa data pendukung maupun solusi alternatif." }
+    ],
+    "weights": { "A": 2, "B": 5, "C": 3, "D": 1, "E": 4 },
+    "explanation": "Opsi B (skor 5) jujur, berani konstruktif berbasis data, santun, dan tetap loyal menjalankan keputusan resmi. Opsi E (skor 4) berani menyampaikan masukan namun belum dilengkapi data dan alternatif. Opsi C (skor 3) tidak konstruktif. Opsi A (skor 2) tidak beretika secara hierarki komunikasi. Opsi D (skor 1) sabotase pasif terhadap organisasi."
+  },
+  {
+    "id": "tkp-040",
+    "category": "TKP",
+    "subtopic": "Profesionalisme",
+    "type": "generated_hots",
+    "question": "Anda tidak sengaja menghapus salah satu lembar kerja penting pada dokumen rekapitulasi proyek tim yang belum sempat tersinkronisasi ulang. Rekan tim Anda baru akan memakainya dua jam lagi. Tindakan paling tepat adalah...",
+    "options": [
+      { "key": "A", "text": "Berpura-pura tidak tahu siapa yang menghapusnya saat dokumen dibuka nanti." },
+      { "key": "B", "text": "Menyalahkan gangguan sistem komputer agar tidak ditegur oleh ketua tim." },
+      { "key": "C", "text": "Segera mengakui kekeliruan tersebut secara jujur kepada ketua tim dan rekan terkait, berupaya memulihkannya dari cadangan atau riwayat versi, serta langsung menyusun ulang bagian yang hilang agar tenggat dua jam tetap aman." },
+      { "key": "D", "text": "Langsung melapor ke ketua tim tentang kesalahan tersebut dan menunggu arahan selanjutnya tanpa mencoba memulihkannya dulu." },
+      { "key": "E", "text": "Berusaha membuat ulang sebisanya tanpa memberi tahu siapa pun walaupun beberapa angka mungkin tidak lengkap." }
+    ],
+    "weights": { "A": 1, "B": 2, "C": 5, "D": 4, "E": 3 },
+    "explanation": "Opsi C (skor 5) akuntabel, jujur mengakui kesalahan, dan langsung bekerja keras memulihkan data sebelum tenggat terlewati. Opsi D (skor 4) jujur melapor tetapi kurang proaktif bertindak. Opsi E (skor 3) berusaha memperbaiki namun tidak transparan dan berisiko menghasilkan data keliru. Opsi B (skor 2) mencari kambing hitam. Opsi A (skor 1) tidak jujur dan lepas tanggung jawab."
+  },
+  {
+    "id": "tkp-041",
+    "category": "TKP",
+    "subtopic": "Profesionalisme",
+    "type": "generated_hots",
+    "question": "Pada tahun pertama bekerja, Anda ditempatkan pada bagian pengolahan arsip yang sebelumnya tidak sesuai dengan ekspektasi jurusan kuliah Anda. Rekan di bagian lain tampak menangani pekerjaan yang lebih sesuai minat Anda. Sikap paling tepat Anda adalah...",
+    "options": [
+      { "key": "A", "text": "Mengajukan permintaan pindah divisi berulang kali sejak minggu pertama bekerja." },
+      { "key": "B", "text": "Bekerja sekadarnya karena merasa pekerjaan tersebut tidak mengembangkan potensi diri." },
+      { "key": "C", "text": "Tetap menjalankan tugas pengolahan arsip secara sungguh-sungguh dan profesional, mempelajari cara meningkatkan efisiensi kerja di bagian tersebut, serta terbuka mengembangkan keterampilan tambahan untuk peluang karier berikutnya." },
+      { "key": "D", "text": "Menyampaikan kekecewaan penempatan kerja di media sosial agar didengar pihak kepegawaian." },
+      { "key": "E", "text": "Tetap mengerjakan tugas dengan baik meski sesekali masih mengeluh kepada rekan seruangan." }
+    ],
+    "weights": { "A": 3, "B": 2, "C": 5, "D": 1, "E": 4 },
+    "explanation": "Opsi C (skor 5) berdedikasi tinggi, profesional di posisi mana pun, inovatif, dan matang merencanakan pengembangan diri. Opsi E (skor 4) sudah bekerja baik tetapi masih perlu meningkatkan kedewasaan emosi. Opsi A (skor 3) terburu-buru sebelum menunjukkan kinerja. Opsi B (skor 2) menurunkan mutu pelayanan. Opsi D (skor 1) tidak profesional."
+  },
+  {
+    "id": "tkp-042",
+    "category": "TKP",
+    "subtopic": "Profesionalisme",
+    "type": "generated_hots",
+    "question": "Saat menjalani perjalanan dinas luar kota, sisa anggaran konsumsi harian yang tidak terpakai ternyata masih cukup banyak dibanding pagu maksimal. Teman perjalanan menyarankan agar tetap dibuat kuitansi penuh sesuai batas maksimal supaya bisa dibagi bersama. Sikap paling tepat Anda adalah...",
+    "options": [
+      { "key": "A", "text": "Menyetujui saran tersebut karena semua peserta perjalanan dinas melakukannya." },
+      { "key": "B", "text": "Menolak tegas namun santun, melaporkan pengeluaran sesuai bukti transaksi sebenarnya, dan mengembalikan sisa anggaran yang tidak terpakai sesuai ketentuan keuangan negara." },
+      { "key": "C", "text": "Meminta teman saja yang menandatangani kuitansi penuh sementara Anda tidak ikut tanda tangan." },
+      { "key": "D", "text": "Menggunakan sisa uang tersebut untuk membeli oleh-oleh kantor agar terasa lebih bermanfaat." },
+      { "key": "E", "text": "Menyimpan sisa anggaran di kas pribadi terlebih dahulu sampai ditanya oleh bagian keuangan." }
+    ],
+    "weights": { "A": 1, "B": 5, "C": 3, "D": 2, "E": 4 },
+    "explanation": "Opsi B (skor 5) menegakkan akuntabilitas dan kejujuran penuh terhadap keuangan negara sesuai bukti riil. Opsi E (skor 4) tidak memalsukan kuitansi tetapi terlambat menuntaskan pengembalian sesuai prosedur. Opsi C (skor 3) membiarkan kecurangan tetap terjadi meski tidak ikut tanda tangan. Opsi D (skor 2) tetap menyalahgunakan pos anggaran. Opsi A (skor 1) melakukan pemalsuan pertanggungjawaban."
+  },
+  {
+    "id": "tkp-043",
+    "category": "TKP",
+    "subtopic": "Anti-Radikalisme",
+    "type": "generated_hots",
+    "question": "Dalam sebuah diskusi santai di luar jam kerja, seorang rekan kerja mengajak Anda menandatangani petisi daring yang menuntut pembubaran sistem demokrasi Pancasila dan menolak seluruh kebijakan pemerintah tanpa solusi konstitusional. Sikap paling tepat Anda adalah...",
+    "options": [
+      { "key": "A", "text": "Ikut menandatangani petisi sekadar menghargai ajakan pertemanan." },
+      { "key": "B", "text": "Menolak ajakan tersebut secara tegas dan santun, mengingatkan komitmen kesetiaan ASN terhadap Pancasila dan UUD 1945, serta menyampaikan bahwa aspirasi semestinya disalurkan lewat mekanisme konstitusional." },
+      { "key": "C", "text": "Menghindari percakapan dengan berpura-pura menerima telepon penting lalu pergi." },
+      { "key": "D", "text": "Membagikan tautan petisi itu ke grup kantor untuk menanyakan pendapat rekan lain." },
+      { "key": "E", "text": "Menolak secara pribadi namun tidak mau menjelaskan alasannya agar tidak terjadi perdebatan." }
+    ],
+    "weights": { "A": 1, "B": 5, "C": 3, "D": 2, "E": 4 },
+    "explanation": "Opsi B (skor 5) tegas menolak paham anti-Pancasila, tetap santun, edukatif, dan menegaskan koridor konstitusional. Opsi E (skor 4) sikap pribadinya sudah benar tetapi kurang memberi penguatan nilai ASN. Opsi C (skor 3) menghindar tanpa kejelasan sikap. Opsi D (skor 2) berisiko menyebarkan petisi ekstrem. Opsi A (skor 1) melanggar sumpah setia ASN."
+  },
+  {
+    "id": "tkp-044",
+    "category": "TKP",
+    "subtopic": "Anti-Radikalisme",
+    "type": "generated_hots",
+    "question": "Anda mengetahui adanya seorang mahasiswa magang di unit kerja Anda yang kerap membagikan selebaran digital berisi ajakan intoleransi terhadap kelompok minoritas kepada pegawai muda lainnya saat jam istirahat. Tindakan paling tepat yang Anda lakukan adalah...",
+    "options": [
+      { "key": "A", "text": "Membiarkannya saja karena ia bukan pegawai tetap sehingga tidak terikat aturan kantor." },
+      { "key": "B", "text": "Mengajak ia berdialog secara pribadi dengan tenang untuk mengklarifikasi maksudnya, menjelaskan bahwa lingkungan kerja wajib inklusif dan bebas intoleransi, lalu berkoordinasi dengan pembimbing magang serta pimpinan unit agar ditindaklanjuti sesuai aturan." },
+      { "key": "C", "text": "Merampas ponsel mahasiswa tersebut dan menghapus seluruh selebaran digitalnya secara paksa." },
+      { "key": "D", "text": "Menyampaikan teguran singkat secara pribadi agar ia tidak lagi membagikan selebaran itu di ruang kerja." },
+      { "key": "E", "text": "Mengusir mahasiswa magang tersebut dari kantor hari itu juga tanpa berkoordinasi dengan pimpinan." }
+    ],
+    "weights": { "A": 1, "B": 5, "C": 2, "D": 4, "E": 3 },
+    "explanation": "Opsi B (skor 5) persuasif, jelas menegakkan prinsip inklusivitas, sekaligus menempuh jalur koordinasi struktural bersama pembimbing dan pimpinan. Opsi D (skor 4) sudah tegas menegur namun belum menindaklanjuti secara kelembagaan. Opsi E (skor 3) melampaui kewenangan tanpa prosedur. Opsi C (skor 2) main hakim sendiri dan melanggar hak privasi. Opsi A (skor 1) abai terhadap penyebaran intoleransi."
+  },
+  {
+    "id": "tkp-045",
+    "category": "TKP",
+    "subtopic": "Anti-Radikalisme",
+    "type": "generated_hots",
+    "question": "Sebuah pesan berantai masuk ke ponsel Anda yang memprovokasi warga agar memboikot tempat usaha milik golongan tertentu karena isu yang belum terbukti kebenarannya. Beberapa kerabat mulai meneruskan pesan itu karena ikut terpancing emosi. Langkah paling tepat Anda adalah...",
+    "options": [
+      { "key": "A", "text": "Ikut meneruskan pesan tersebut dengan tambahan kalimat 'mohon dicek sendiri kebenarannya'." },
+      { "key": "B", "text": "Menghapus pesan tersebut dan diam saja meskipun kerabat terus meneruskannya." },
+      { "key": "C", "text": "Menahan diri untuk tidak menyebarkannya, memverifikasi informasi melalui sumber resmi, lalu membagikan fakta pelurusan dengan bahasa sejuk kepada kerabat serta melaporkan konten provokatif ke kanal resmi bila perlu." },
+      { "key": "D", "text": "Meminta kerabat berhenti menyebarkan pesan itu karena khawatir terkena masalah hukum." },
+      { "key": "E", "text": "Membalas pesan tersebut dengan mencaci maki pembuat isu provokatif di grup keluarga." }
+    ],
+    "weights": { "A": 1, "B": 3, "C": 5, "D": 4, "E": 2 },
+    "explanation": "Opsi C (skor 5) memutus rantai hoaks/provokasi, memverifikasi fakta secara akurat, meluruskan dengan sejuk, dan menempuh jalur pelaporan resmi. Opsi D (skor 4) mencegah penyebaran tetapi belum meluruskan dengan fakta resmi. Opsi B (skor 3) aman bagi diri sendiri namun pasif terhadap kerabat. Opsi E (skor 2) emosional dan memperkeruh suasana. Opsi A (skor 1) tetap memperluas penyebaran provokasi."
+  }
+]

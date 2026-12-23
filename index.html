@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CAT CPNS — Simulasi Ujian</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: {
+              bg: '#F6F3EC',
+              card: '#FCFBF7',
+              border: '#E5DFD3',
+              muted: '#EFEAE0',
+            },
+            ink: {
+              DEFAULT: '#2C2A27',
+              soft: '#5E5A53',
+              faint: '#8A847A',
+            },
+            sage: {
+              DEFAULT: '#3F5E4D',
+              hover: '#334D3F',
+              soft: '#EBF0EC',
+            },
+            terra: {
+              DEFAULT: '#C27B58',
+              soft: '#FAF0EB',
+            },
+            cat: {
+              bg: '#F4F7F9',
+              banner: '#E6EEF2',
+              border: '#CBD5E1',
+              teal: '#1F5C6B',
+              'teal-dark': '#174753',
+              'teal-soft': '#EBF3F5',
+              ink: '#1E293B',
+              muted: '#64748B',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #F4F7F9;
+      color: #1E293B;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    body.mode-exam {
+      background-color: #F6F3EC;
+      color: #2C2A27;
+    }
+    .svg-container svg {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+    .option-svg svg {
+      max-width: 120px;
+      max-height: 90px;
+      height: auto;
+      width: auto;
+      display: block;
+    }
+    .cat-banner-pattern {
+      background-image:
+        linear-gradient(135deg, rgba(31, 92, 107, 0.08) 25%, transparent 25%),
+        linear-gradient(225deg, rgba(31, 92, 107, 0.14) 25%, transparent 25%),
+        linear-gradient(45deg, rgba(23, 71, 83, 0.10) 25%, transparent 25%);
+      background-size: 64px 64px;
+    }
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 3px;
+    }
+    body.mode-exam ::-webkit-scrollbar-thumb {
+      background: #D6CFC2;
+    }
+    @keyframes slideInToast {
+      from {
+        opacity: 0;
+        transform: translateY(-10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .toast-enter {
+      animation: slideInToast 0.2s ease-out;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Global Loading / Error State -->
+  <div id="view-loading" class="flex-1 flex items-center justify-center p-6">
+    <div class="bg-white border border-cat-border rounded-xl p-8 max-w-md w-full text-center shadow-sm">
+      <div id="loading-spinner" class="w-8 h-8 border-2 border-cat-teal border-t-transparent rounded-full animate-spin mx-auto mb-4"></div>
+      <p id="loading-text" class="text-sm text-cat-muted">Memuat bank soal dari folder data/...</p>
+      <div id="loading-error" class="hidden text-left mt-2">
+        <h2 class="text-base font-semibold text-red-700 mb-2">Gagal Memuat Bank Soal</h2>
+        <p id="loading-error-msg" class="text-sm text-cat-muted mb-4 leading-relaxed"></p>
+        <div class="bg-cat-bg border border-cat-border rounded-lg p-3 text-xs text-cat-muted">
+          Pastikan aplikasi dijalankan melalui <strong>start.bat</strong> (bukan dibuka langsung lewat <code>file://</code>) dan file <code>data/index.json</code> valid.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- VIEW 1: HALAMAN DEPAN (NO. 3 SLATE-TEAL ALA CAT BKN) -->
+  <div id="view-setup" class="hidden flex-1 flex flex-col min-h-screen bg-cat-bg">
+    <!-- Banner Atas Geometris -->
+    <header class="bg-cat-banner border-b border-cat-border relative overflow-hidden">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between relative z-10">
+        <div>
+          <h1 class="text-xl sm:text-2xl font-extrabold tracking-tight text-cat-teal-dark leading-none">CAT CPNS</h1>
+          <p class="text-[11px] sm:text-xs font-medium tracking-wider text-cat-muted uppercase mt-1">Simulasi Computer Assisted Test</p>
+        </div>
+        <div class="hidden sm:flex items-center gap-2 px-3 py-1 rounded-full bg-white/85 border border-cat-border text-xs font-medium text-cat-ink">
+          <span class="w-2 h-2 rounded-full bg-cat-teal"></span>
+          <span id="bank-total-pill">Memuat soal...</span>
+        </div>
+      </div>
+      <!-- Aksen Segitiga Geometris Kanan -->
+      <svg class="absolute right-0 top-0 h-full w-48 sm:w-64 pointer-events-none select-none" viewBox="0 0 260 80" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+        <polygon points="150,0 260,0 260,80" fill="#1F5C6B" opacity="0.16" />
+        <polygon points="200,0 260,0 230,45" fill="#1F5C6B" opacity="0.35" />
+        <polygon points="230,45 260,0 260,80" fill="#174753" opacity="0.55" />
+        <polygon points="180,80 230,45 260,80" fill="#1F5C6B" opacity="0.8" />
+        <polygon points="130,36 155,36 142,58" fill="#1F5C6B" opacity="0.65" />
+      </svg>
+    </header>
+
+    <!-- Card Registrasi Peserta -->
+    <main class="flex-1 flex items-center justify-center px-4 py-8 sm:py-12">
+      <div class="w-full max-w-lg bg-white border border-cat-border rounded-lg shadow-sm overflow-hidden">
+        <!-- Header Bar Teal -->
+        <div class="bg-cat-teal px-6 py-3.5 text-center">
+          <h2 class="text-sm font-bold tracking-widest uppercase text-white">Registrasi Peserta</h2>
+        </div>
+
+        <form id="setup-form" class="p-6 sm:p-7 space-y-5" novalidate>
+          <!-- Baris 1: Nama Peserta -->
+          <div class="grid grid-cols-1 sm:grid-cols-[130px_1fr] gap-2 sm:gap-4 sm:items-center">
+            <label for="input-participant-name" class="text-sm font-medium text-cat-ink">
+              Nama Peserta <span class="text-red-600">*</span>
+            </label>
+            <input
+              type="text"
+              id="input-participant-name"
+              placeholder="Masukkan nama lengkap"
+              autocomplete="name"
+              class="w-full px-3.5 py-2 rounded-md border border-cat-border bg-white text-sm text-cat-ink placeholder:text-slate-400 focus:outline-none focus:border-cat-teal focus:ring-1 focus:ring-cat-teal"
+            />
+          </div>
+
+          <!-- Baris 2: Jenis Tes (Dropdown, default FULL) -->
+          <div class="grid grid-cols-1 sm:grid-cols-[130px_1fr] gap-2 sm:gap-4 sm:items-center">
+            <label for="select-test-type" class="text-sm font-medium text-cat-ink">
+              Jenis Tes <span class="text-red-600">*</span>
+            </label>
+            <select
+              id="select-test-type"
+              class="w-full px-3.5 py-2 rounded-md border border-cat-border bg-white text-sm text-cat-ink focus:outline-none focus:border-cat-teal focus:ring-1 focus:ring-cat-teal cursor-pointer"
+            >
+              <option value="ALL" selected>Full SKD (110 soal · 100 mnt)</option>
+              <option value="TWK">TWK — Tes Wawasan Kebangsaan</option>
+              <option value="TIU">TIU — Tes Intelegensia Umum</option>
+              <option value="TKP">TKP — Tes Karakteristik Pribadi</option>
+            </select>
+          </div>
+
+          <!-- Baris 3 (kondisional): Jumlah Soal (saat memilih TWK / TIU / TKP) -->
+          <div id="row-question-count" class="hidden grid grid-cols-1 sm:grid-cols-[130px_1fr] gap-2 sm:gap-4 sm:items-center">
+            <label for="input-question-count" class="text-sm font-medium text-cat-ink">
+              Jumlah Soal <span class="text-red-600">*</span>
+            </label>
+            <div class="flex items-center gap-2.5">
+              <input
+                type="number"
+                id="input-question-count"
+                min="1"
+                value="30"
+                class="w-24 px-3 py-2 rounded-md border border-cat-border bg-white text-sm text-cat-ink focus:outline-none focus:border-cat-teal focus:ring-1 focus:ring-cat-teal"
+              />
+              <span id="available-count-hint" class="text-xs text-cat-muted">Tersedia: 0 soal</span>
+            </div>
+          </div>
+
+          <!-- Baris 4: Notif Waktu (Opsional, List Baris No. 3) -->
+          <div class="grid grid-cols-1 sm:grid-cols-[130px_1fr] gap-2 sm:gap-4 items-start pt-0.5">
+            <div class="sm:pt-2">
+              <span class="text-sm font-medium text-cat-ink block">Notif Waktu</span>
+              <span class="text-[11px] text-cat-muted block">(opsional)</span>
+            </div>
+            <div class="space-y-2">
+              <div id="alert-rows-container" class="space-y-2"></div>
+              <button
+                type="button"
+                id="btn-add-alert"
+                class="text-xs font-medium text-cat-teal hover:text-cat-teal-dark hover:underline inline-flex items-center gap-1 pt-0.5"
+              >
+                + Tambah pengingat
+              </button>
+            </div>
+          </div>
+
+          <!-- Pesan Validasi / Info Error -->
+          <div id="setup-error-banner" class="hidden rounded-md bg-red-50 border border-red-200 px-3.5 py-2.5 text-xs text-red-700 leading-relaxed"></div>
+
+          <!-- Baris Tombol Mulai Tes -->
+          <div class="grid grid-cols-1 sm:grid-cols-[130px_1fr] gap-2 sm:gap-4 pt-2 border-t border-slate-100">
+            <div class="hidden sm:block"></div>
+            <div class="flex flex-wrap items-center gap-3.5">
+              <button
+                type="submit"
+                id="btn-start-exam"
+                class="px-6 py-2.5 rounded-md bg-cat-teal hover:bg-cat-teal-dark text-white text-sm font-bold tracking-wide uppercase transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+              >
+                Mulai Tes
+              </button>
+              <span id="setup-duration-estimate" class="text-xs text-cat-muted">Estimasi: 100 menit</span>
+            </div>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <!-- Footer Info Bank Soal Ringkas -->
+    <footer class="py-4 px-5 text-center text-xs text-cat-muted">
+      <span id="bank-breakdown-footer">Memuat ringkasan bank soal...</span>
+    </footer>
+  </div>
+
+  <!-- VIEW 2: UJIAN BERLANGSUNG (Tetap Krem Kertas Nyaman di Mata) -->
+  <div id="view-exam" class="hidden flex-1 flex flex-col min-h-screen bg-paper-bg text-ink">
+    <!-- Toast Notifikasi Waktu -->
+    <div id="exam-toast-container" class="fixed top-16 right-4 z-40 flex flex-col gap-2 max-w-xs w-full pointer-events-none"></div>
+
+    <!-- Header Atas Ramping -->
+    <header class="sticky top-0 z-20 bg-paper-card/95 backdrop-blur border-b border-paper-border">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-4 min-w-0">
+          <span class="font-bold text-base tracking-tight text-ink shrink-0">CAT CPNS</span>
+          <div class="hidden sm:flex items-center gap-2.5 text-xs text-ink-soft truncate">
+            <span id="exam-participant-label" class="font-medium text-ink truncate"></span>
+            <span class="text-paper-border">|</span>
+            <span id="exam-progress-text" class="shrink-0">Progres: 0 / 0 soal</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2.5 sm:gap-3">
+          <button
+            type="button"
+            id="btn-toggle-nav"
+            class="px-3 py-1.5 rounded-lg border border-paper-border bg-paper-bg hover:bg-paper-muted text-xs font-medium text-ink transition-colors"
+            title="Tampilkan atau sembunyikan panel nomor soal"
+          >
+            Navigasi Soal
+          </button>
+
+          <div class="px-3 py-1.5 rounded-lg bg-paper-bg border border-paper-border text-sm font-mono font-semibold text-ink tabular-nums" id="exam-timer">
+            00:00:00
+          </div>
+
+          <button
+            type="button"
+            id="btn-finish-exam"
+            class="px-3.5 py-1.5 rounded-lg bg-sage hover:bg-sage-hover text-white text-xs sm:text-sm font-medium transition-colors"
+          >
+            Selesai Ujian
+          </button>
+        </div>
+      </div>
+      <!-- Progress Bar Tipis -->
+      <div class="w-full h-1 bg-paper-muted">
+        <div id="exam-progress-bar" class="h-full bg-sage transition-all duration-200" style="width: 0%"></div>
+      </div>
+    </header>
+
+    <!-- Konten Utama Ujian -->
+    <div class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 flex flex-col lg:flex-row gap-6 items-start">
+      <!-- Tengah: Kartu Soal Lapang -->
+      <div class="flex-1 w-full min-w-0">
+        <div class="bg-paper-card border border-paper-border rounded-xl p-5 sm:p-8 shadow-sm">
+          <!-- Nomor Urut Soal (TANPA kategori & subtopik) -->
+          <div class="flex items-center justify-between border-b border-paper-border pb-3 mb-5">
+            <span id="exam-question-number" class="text-xs font-bold uppercase tracking-widest text-sage">SOAL NO. 1</span>
+            <span id="exam-progress-mobile" class="sm:hidden text-xs text-ink-soft">0 / 0 terjawab</span>
+          </div>
+
+          <!-- Gambar Soal Figural (jika ada) -->
+          <div id="exam-question-media" class="hidden mb-6 p-4 bg-white border border-paper-border rounded-lg"></div>
+
+          <!-- Teks Pertanyaan -->
+          <div id="exam-question-text" class="text-base sm:text-[17px] leading-relaxed text-ink whitespace-pre-line mb-7"></div>
+
+          <!-- 5 Kartu Opsi A-E -->
+          <div id="exam-options-list" class="space-y-3"></div>
+        </div>
+
+        <!-- Navigasi Bawah Kartu Soal -->
+        <div class="mt-5 flex items-center justify-between gap-3">
+          <button
+            type="button"
+            id="btn-prev-question"
+            class="px-4 py-2.5 rounded-lg border border-paper-border bg-paper-card hover:bg-paper-muted text-sm font-medium text-ink transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
+          >
+            &larr; Sebelumnya
+          </button>
+
+          <span class="hidden sm:inline text-xs text-ink-faint">Shortcut: A–E pilih jawaban, &larr;/&rarr; pindah soal</span>
+
+          <button
+            type="button"
+            id="btn-next-question"
+            class="px-4 py-2.5 rounded-lg border border-paper-border bg-paper-card hover:bg-paper-muted text-sm font-medium text-ink transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
+          >
+            Selanjutnya &rarr;
+          </button>
+        </div>
+      </div>
+
+      <!-- Kanan: Panel Navigasi Soal (Collapsible) -->
+      <aside id="exam-nav-panel" class="w-full lg:w-72 shrink-0 bg-paper-card border border-paper-border rounded-xl p-4 sm:p-5 shadow-sm lg:sticky lg:top-20">
+        <div class="flex items-center justify-between mb-3">
+          <h2 class="text-sm font-semibold text-ink">Navigasi Soal</h2>
+          <button type="button" id="btn-close-nav" class="text-xs text-ink-faint hover:text-ink">Sembunyikan</button>
+        </div>
+
+        <!-- Legenda: hanya 2 status (+ aktif) -->
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs text-ink-soft mb-4 pb-3 border-b border-paper-border">
+          <div class="flex items-center gap-1.5">
+            <span class="w-3 h-3 rounded bg-sage inline-block"></span>
+            <span>Sudah dijawab</span>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <span class="w-3 h-3 rounded bg-white border border-paper-border inline-block"></span>
+            <span>Belum dijawab</span>
+          </div>
+        </div>
+
+        <div id="exam-nav-grid" class="grid grid-cols-5 sm:grid-cols-8 lg:grid-cols-5 gap-2 p-1.5 -m-1.5 max-h-[55vh] overflow-y-auto"></div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- MODAL KONFIRMASI SELESAI UJIAN -->
+  <div id="modal-finish" class="hidden fixed inset-0 z-50 bg-ink/40 flex items-center justify-center p-4">
+    <div class="bg-paper-card border border-paper-border rounded-xl max-w-md w-full p-6 shadow-lg">
+      <h3 class="text-lg font-bold text-ink mb-2">Akhiri Ujian?</h3>
+      <p id="modal-finish-summary" class="text-sm text-ink-soft leading-relaxed mb-5"></p>
+      <div class="flex items-center justify-end gap-2.5">
+        <button type="button" id="btn-cancel-finish" class="px-4 py-2 rounded-lg border border-paper-border bg-white hover:bg-paper-muted text-sm font-medium text-ink">
+          Kembali Mengerjakan
+        </button>
+        <button type="button" id="btn-confirm-finish" class="px-4 py-2 rounded-lg bg-sage hover:bg-sage-hover text-white text-sm font-medium">
+          Ya, Selesai Ujian
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- VIEW 3: HALAMAN SKOR (NO. 3 SLATE-TEAL ALA CAT BKN) -->
+  <div id="view-result" class="hidden flex-1 flex flex-col min-h-screen bg-cat-bg">
+    <!-- Banner Atas Geometris -->
+    <header class="bg-cat-banner border-b border-cat-border relative overflow-hidden">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between relative z-10">
+        <div>
+          <h1 class="text-xl sm:text-2xl font-extrabold tracking-tight text-cat-teal-dark leading-none">CAT CPNS</h1>
+          <p class="text-[11px] sm:text-xs font-medium tracking-wider text-cat-muted uppercase mt-1">Simulasi Computer Assisted Test</p>
+        </div>
+      </div>
+      <svg class="absolute right-0 top-0 h-full w-48 sm:w-64 pointer-events-none select-none" viewBox="0 0 260 80" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+        <polygon points="150,0 260,0 260,80" fill="#1F5C6B" opacity="0.16" />
+        <polygon points="200,0 260,0 230,45" fill="#1F5C6B" opacity="0.35" />
+        <polygon points="230,45 260,0 260,80" fill="#174753" opacity="0.55" />
+        <polygon points="180,80 230,45 260,80" fill="#1F5C6B" opacity="0.8" />
+        <polygon points="130,36 155,36 142,58" fill="#1F5C6B" opacity="0.65" />
+      </svg>
+    </header>
+
+    <main class="flex-1 flex items-center justify-center px-4 py-8 sm:py-12">
+      <div class="w-full max-w-xl bg-white border border-cat-border rounded-lg shadow-sm overflow-hidden">
+        <!-- Header Bar Teal -->
+        <div class="bg-cat-teal px-6 py-3.5 text-center">
+          <h2 class="text-sm font-bold tracking-widest uppercase text-white">Hasil Simulasi</h2>
+        </div>
+
+        <div class="p-6 sm:p-7 space-y-6">
+          <!-- Info Peserta & Status Pill -->
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-slate-100">
+            <div class="min-w-0">
+              <p id="result-meta" class="text-sm font-medium text-cat-ink"></p>
+              <p id="result-time-meta" class="text-xs text-cat-muted mt-0.5"></p>
+            </div>
+            <span id="result-overall-pill" class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold tracking-wide uppercase"></span>
+          </div>
+
+          <!-- Skor Total Besar -->
+          <div class="text-center py-1">
+            <div class="flex items-baseline justify-center gap-1.5">
+              <span id="result-total-score" class="text-5xl font-extrabold tracking-tight text-cat-ink tabular-nums">0</span>
+              <span id="result-total-max" class="text-xl font-medium text-cat-muted tabular-nums">/ 0</span>
+            </div>
+            <p class="text-xs font-medium text-cat-muted mt-1">Skor Total</p>
+          </div>
+
+          <!-- 3 Kotak Skor Kategori -->
+          <div id="result-score-cards" class="grid grid-cols-1 sm:grid-cols-3 gap-3"></div>
+
+          <!-- Keterangan Singkat -->
+          <p id="result-overall-note" class="text-center text-xs text-cat-muted leading-relaxed"></p>
+
+          <!-- Tombol Aksi -->
+          <div class="flex flex-wrap items-center justify-center gap-3 pt-1">
+            <button
+              type="button"
+              id="btn-open-review"
+              class="px-6 py-2.5 rounded-md bg-cat-teal hover:bg-cat-teal-dark text-white text-sm font-semibold transition-colors"
+            >
+              Lihat Pembahasan
+            </button>
+            <button
+              type="button"
+              id="btn-new-session"
+              class="px-6 py-2.5 rounded-md border border-cat-border bg-white hover:bg-cat-bg text-cat-ink text-sm font-semibold transition-colors"
+            >
+              Tes Baru
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- VIEW 4: PEMBAHASAN LENGKAP (DIBUKA DARI TOMBOL "LIHAT PEMBAHASAN") -->
+  <div id="view-review" class="hidden flex-1 flex flex-col min-h-screen bg-cat-bg">
+    <header class="sticky top-0 z-20 bg-white/95 backdrop-blur border-b border-cat-border">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+          <button
+            type="button"
+            id="btn-back-to-score"
+            class="px-3 py-1.5 rounded-md border border-cat-border bg-cat-bg hover:bg-slate-200/70 text-xs font-semibold text-cat-ink transition-colors shrink-0"
+          >
+            &larr; Kembali ke Skor
+          </button>
+          <h2 class="text-sm sm:text-base font-bold text-cat-ink truncate">Pembahasan Soal</h2>
+        </div>
+        <button
+          type="button"
+          id="btn-new-session-review"
+          class="px-3.5 py-1.5 rounded-md bg-cat-teal hover:bg-cat-teal-dark text-white text-xs font-semibold transition-colors shrink-0"
+        >
+          Tes Baru
+        </button>
+      </div>
+    </header>
+
+    <main class="flex-1 py-6 px-4 sm:px-6">
+      <div class="max-w-4xl mx-auto space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <p id="review-summary-text" class="text-sm text-cat-muted"></p>
+          <div class="flex flex-wrap gap-2" id="result-filter-group">
+            <button type="button" data-rfilter="ALL" class="rfilter-btn px-3 py-1.5 rounded-md border text-xs font-medium transition-colors">Semua</button>
+            <button type="button" data-rfilter="INCORRECT" class="rfilter-btn px-3 py-1.5 rounded-md border text-xs font-medium transition-colors">Belum Maksimal / Salah</button>
+            <button type="button" data-rfilter="UNANSWERED" class="rfilter-btn px-3 py-1.5 rounded-md border text-xs font-medium transition-colors">Kosong</button>
+          </div>
+        </div>
+
+        <div id="result-review-list" class="space-y-4"></div>
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

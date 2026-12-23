@@ -1,0 +1,322 @@
+[
+  {
+    "id": "twk-001",
+    "category": "TWK",
+    "subtopic": "Nasionalisme (Cinta Tanah Air)",
+    "type": "referensi_fr",
+    "question": "Menjelang akhir 2026 seorang warganet menyerukan boikot total terhadap semua barang impor sebagai wujud nasionalisme termasuk obat dan bahan baku industri yang belum dapat diproduksi di dalam negeri. Kelima pernyataan berikut benar. Pernyataan yang paling tepat untuk membantah pendapat itu adalah...",
+    "options": [
+      { "key": "A", "text": "Pemerintah mewajibkan penggunaan produk dalam negeri dalam pengadaan barang dan jasa tertentu" },
+      { "key": "B", "text": "Penolakan itu dapat memutus pasokan obat yang komponennya sebagian besar masih diimpor" },
+      { "key": "C", "text": "Banyak produk usaha kecil dalam negeri kini dipasarkan melalui lokapasar daring" },
+      { "key": "D", "text": "Produk impor yang beredar di Indonesia wajib mencantumkan informasi dalam bahasa Indonesia" },
+      { "key": "E", "text": "Gerakan nasional Bangga Buatan Indonesia mendorong masyarakat membeli produk lokal" }
+    ],
+    "answer": "B",
+    "explanation": "Opsi A dan E justru berpihak pada pendapat warganet karena sama-sama mendorong penggunaan produk dalam negeri, sedangkan opsi C dan D benar tetapi tidak menyentuh inti pendapatnya. Opsi B langsung membantah alasan tersebut karena boikot total dapat membahayakan rakyat akibat terputusnya pasokan obat impor."
+  },
+  {
+    "id": "twk-002",
+    "category": "TWK",
+    "subtopic": "Nasionalisme (Kesadaran Berbangsa dan Bernegara)",
+    "type": "referensi_fr",
+    "question": "Pendapat \"nasionalisme tidak relevan lagi karena warga dunia kini saling terhubung\" paling tepat dibantah dengan menunjukkan bahwa...",
+    "options": [
+      { "key": "A", "text": "Sila kedua Pancasila mengakui kemanusiaan yang adil dan beradab bagi seluruh bangsa di dunia" },
+      { "key": "B", "text": "Banyak warga Indonesia kini bekerja di perusahaan multinasional di luar negeri" },
+      { "key": "C", "text": "Jumlah pengguna internet Indonesia termasuk yang terbesar di dunia saat ini" },
+      { "key": "D", "text": "Persaingan kepentingan antarnegara tetap berlangsung meski warganya makin terhubung" },
+      { "key": "E", "text": "Globalisasi sebenarnya telah berlangsung sejak zaman perdagangan rempah-rempah" }
+    ],
+    "answer": "D",
+    "explanation": "Alasan pendapat tersebut adalah warga dunia saling terhubung. Opsi B dan C justru mendukung alasan itu, opsi E hanya membahas sejarah globalisasi, dan opsi A tidak membantah pernyataan. Opsi D langsung membantahnya karena selama persaingan kepentingan antarnegara tetap ada, setiap bangsa tetap membutuhkan nasionalisme."
+  },
+  {
+    "id": "twk-003",
+    "category": "TWK",
+    "subtopic": "Nasionalisme (Persatuan dan Kesatuan)",
+    "type": "referensi_fr",
+    "question": "Hari Kesetiakawanan Sosial Nasional diperingati setiap 20 Desember untuk mengenang kemanunggalan rakyat dan TNI ketika menghadapi Agresi Militer Belanda Kedua pada Desember 1948. Kelima tindakan berikut sama-sama terpuji. Tindakan yang paling tepat mencerminkan nilai kesetiakawanan sosial adalah...",
+    "options": [
+      { "key": "A", "text": "Seorang pelajar tetap belajar dengan tekun walaupun gedung sekolahnya rusak terendam banjir" },
+      { "key": "B", "text": "Seorang warga melaporkan retakan tanggul sungai kepada pemerintah desa sesuai prosedur" },
+      { "key": "C", "text": "Warga 1 RT bergiliran memasak di dapur umum bagi tetangga yang rumahnya rusak terendam banjir" },
+      { "key": "D", "text": "Seorang pemuda mempelajari sejarah agresi militer kedua di sebuah museum di Yogyakarta" },
+      { "key": "E", "text": "Seorang pegawai menyelesaikan laporan tepat waktu walaupun ruang kantornya sempat tergenang air banjir" }
+    ],
+    "answer": "C",
+    "explanation": "Kesetiakawanan sosial adalah rasa senasib yang diwujudkan dengan bersama-sama menolong sesama (gotong-royong). Opsi A menunjukkan ketekunan belajar, B kepatuhan prosedur, D minat sejarah (jebakan kata dari soal), dan E tanggung jawab kerja."
+  },
+  {
+    "id": "twk-004",
+    "category": "TWK",
+    "subtopic": "Nasionalisme (Penghargaan terhadap Keberagaman)",
+    "type": "referensi_fr",
+    "question": "Andaikan sebuah perusahaan asing membangun pabrik di sebuah kabupaten dan mendatangkan sejumlah tenaga ahli dari negara asalnya. Kelima sikap warga berikut sama-sama dapat dibenarkan. Sikap yang paling tepat mencerminkan patriotisme tanpa terjerumus ke dalam xenofobia adalah...",
+    "options": [
+      { "key": "A", "text": "Mendorong alih keterampilan dari tenaga ahli asing kepada pekerja lokal sesuai aturan" },
+      { "key": "B", "text": "Menghormati kebiasaan para tenaga ahli asing yang berbeda dari kebiasaan warga setempat" },
+      { "key": "C", "text": "Mengikuti pelatihan bahasa asing agar kelak dapat bekerja sama dengan tenaga ahli dari negara itu" },
+      { "key": "D", "text": "Menyambut para tenaga ahli asing itu dengan ramah sebagai tamu di lingkungan permukiman warga" },
+      { "key": "E", "text": "Membeli produk pabrik itu bila kualitas dan harganya memang sesuai dengan kebutuhannya" }
+    ],
+    "answer": "A",
+    "explanation": "Soal meminta dua nilai sekaligus: patriotisme (membela kepentingan bangsa sendiri) dan tanpa xenofobia (tidak memusuhi orang asing). Opsi B dan D hanya memenuhi syarat kedua, C adalah pengembangan diri, dan E adalah sikap konsumen rasional. Opsi A memenuhi keduanya melalui alih keterampilan pekerja lokal."
+  },
+  {
+    "id": "twk-005",
+    "category": "TWK",
+    "subtopic": "Nasionalisme (Identitas Nasional dan Cita-Cita Bangsa)",
+    "type": "referensi_fr",
+    "question": "Dalam pidato 17 Agustus 1964 yang berjudul Tahun Vivere Pericoloso, Presiden Soekarno merumuskan Trisakti: berdaulat dalam politik, berdikari dalam ekonomi, dan berkepribadian dalam kebudayaan. Kelima contoh berikut sama-sama terpuji. Contoh yang paling tepat mencerminkan prinsip berdikari dalam ekonomi adalah...",
+    "options": [
+      { "key": "A", "text": "Indonesia tidak bergabung dengan pakta pertahanan mana pun sesuai politik luar negeri bebas aktif" },
+      { "key": "B", "text": "Sebuah sanggar desa mengajarkan tari dan tembang daerah kepada anak-anak setiap pekan" },
+      { "key": "C", "text": "Warga kampung bergotong-royong memperbaiki jembatan gantung yang putus diterjang banjir" },
+      { "key": "D", "text": "Kawasan industri baru di sebuah kabupaten mengolah bahan baku impor menjadi produk untuk ekspor" },
+      { "key": "E", "text": "Petani sebuah kabupaten membangun pabrik pupuk organik bersama untuk mengurangi pupuk impor" }
+    ],
+    "answer": "E",
+    "explanation": "Berdikari dalam ekonomi berarti berdiri di atas kaki sendiri dan tidak bergantung pada pihak luar. A mencerminkan berdaulat dalam politik, B berkepribadian dalam kebudayaan, C gotong-royong, dan D masih bergantung pada bahan baku impor. Opsi E menunjukkan kemandirian ekonomi."
+  },
+  {
+    "id": "twk-006",
+    "category": "TWK",
+    "subtopic": "Pilar Negara (Bhinneka Tunggal Ika)",
+    "type": "referensi_fr",
+    "question": "Bhinneka Tunggal Ika merupakan semboyan bangsa Indonesia. Dengan semboyan ini, diharapkan masyarakat tetap bersatu di tengah keberagaman dengan mewujudkan toleransi dan keharmonisan di dalam kehidupan berbangsa. Wujud semboyan Bhinneka Tunggal Ika yang bisa dilakukan pemerintah adalah...",
+    "options": [
+      { "key": "A", "text": "Saling menghargai dan menghormati antar pemeluk agama" },
+      { "key": "B", "text": "Tidak mengganggu peribadatan agama lain" },
+      { "key": "C", "text": "Memberikan jaminan kebebasan dalam memeluk agama dan beribadah" },
+      { "key": "D", "text": "Menyediakan tempat ibadah bagi para pemeluk agama yang berbeda" },
+      { "key": "E", "text": "Meletakkan kepentingan bangsa di atas kepentingan pribadi" }
+    ],
+    "answer": "C",
+    "explanation": "Soal menanyakan wujud yang dilakukan oleh pemerintah, bukan sekadar perilaku masyarakat sehari-hari (opsi A dan B). Peran pemerintah diwujudkan melalui kepastian hukum, kebijakan, dan jaminan perlindungan atas kebebasan memeluk agama serta beribadah."
+  },
+  {
+    "id": "twk-007",
+    "category": "TWK",
+    "subtopic": "Pilar Negara (Pancasila – Keterikatan Antar Sila)",
+    "type": "referensi_fr",
+    "question": "Perhatikan sikap berikut! 1) Menjadikan keputusan mayoritas sebagai keputusan bersama 2) Melakukan musyawarah mufakat dalam pengambilan keputusan 3) Menghormati perbedaan suku, agama dan ras 4) Mendahulukan kepentingan bersama di atas kepentingan pribadi dan golongan 5) Melaksanakan hasil keputusan musyawarah dengan penuh tanggung jawab. Sikap menjaga persatuan dalam nilai kerakyatan di dalam sila keempat terdapat pada nomor...",
+    "options": [
+      { "key": "A", "text": "1, 2 dan 3" },
+      { "key": "B", "text": "1, 3 dan 4" },
+      { "key": "C", "text": "1, 4 dan 5" },
+      { "key": "D", "text": "2, 3 dan 5" },
+      { "key": "E", "text": "2, 4 dan 5" }
+    ],
+    "answer": "E",
+    "explanation": "Soal mencari irisan antara sila ke-3 (persatuan) dan sila ke-4 (kerakyatan/musyawarah). Poin (1) bertentangan dengan prinsip musyawarah mufakat dalam sila ke-4, sedangkan poin (3) lebih berfokus pada sila ke-3 saja. Oleh karena itu, kombinasi yang paling tepat adalah 2, 4, dan 5."
+  },
+  {
+    "id": "twk-008",
+    "category": "TWK",
+    "subtopic": "Pilar Negara (UUD 1945)",
+    "type": "referensi_fr",
+    "question": "Pemerintah membuat sebuah Peraturan Pemerintah Pengganti Undang-Undang (Perppu). Ketika meminta persetujuan DPR, peraturan tersebut ditolak. Dalam hal tersebut, langkah konstitusi yang harus dilakukan pemerintah adalah...",
+    "options": [
+      { "key": "A", "text": "Mengganti peraturan yang ditolak dengan peraturan terbaru" },
+      { "key": "B", "text": "Mencabut peraturan yang dibuat" },
+      { "key": "C", "text": "Mengajukan permohonan peninjauan kembali ke Mahkamah Konstitusi" },
+      { "key": "D", "text": "Mengajukan permohonan peninjauan kembali ke Mahkamah Agung" },
+      { "key": "E", "text": "Meminta DPR untuk meninjau ulang keputusan penolakan tersebut" }
+    ],
+    "answer": "B",
+    "explanation": "Berdasarkan UUD 1945 (Pasal 22 ayat 3), apabila Peraturan Pemerintah Pengganti Undang-Undang (Perppu) tidak mendapat persetujuan dari DPR, maka peraturan tersebut harus dicabut."
+  },
+  {
+    "id": "twk-009",
+    "category": "TWK",
+    "subtopic": "Bela Negara (Bidang Ekonomi)",
+    "type": "referensi_fr",
+    "question": "Pemerintah Indonesia menjalankan kebijakan hilirisasi nikel dengan melarang ekspor bijih mentah agar nilai tambah komoditas dinikmati di dalam negeri. Sejumlah negara mitra dagang mengajukan gugatan ke WTO dan mengancam memutus kerja sama ekonomi. Sebagai warga negara yang memiliki kesadaran bela negara di bidang ekonomi, tindakan yang paling tepat untuk dilakukan adalah...",
+    "options": [
+      { "key": "A", "text": "Aktif mengajak masyarakat membeli produk olahan nikel dalam negeri" },
+      { "key": "B", "text": "Mendorong pemerintah bernegosiasi ulang demi memperlancar ekspor bijih" },
+      { "key": "C", "text": "Menyebarluaskan manfaat hilirisasi melalui media sosial secara aktif" },
+      { "key": "D", "text": "Mendukung pemerintah sambil menggunakan produk industri dalam negeri" },
+      { "key": "E", "text": "Mendorong pengusaha lokal berinvestasi di sektor pengolahan nikel" }
+    ],
+    "answer": "D",
+    "explanation": "Menghadapi ancaman di bidang ekonomi, wujud bela negara yang paling tepat dan komprehensif bagi warga negara adalah mendukung kebijakan kedaulatan ekonomi pemerintah sekaligus melakukan tindakan nyata dengan menggunakan produk industri dalam negeri."
+  },
+  {
+    "id": "twk-010",
+    "category": "TWK",
+    "subtopic": "Bela Negara (Ancaman Siber)",
+    "type": "generated_hots",
+    "question": "Menjelang pemilihan umum, sebuah narasi provokatif menyebar luas di berbagai platform media sosial yang memuat klaim palsu tentang kecurangan hasil penghitungan suara. Konten tersebut diduga diproduksi oleh akun-akun asing yang ingin mendestabilisasi kepercayaan publik terhadap institusi demokrasi Indonesia. Wujud bela negara yang paling efektif dilakukan oleh warga negara biasa adalah...",
+    "options": [
+      { "key": "A", "text": "Memverifikasi konten lalu melaporkannya kepada Bawaslu dan platform terkait" },
+      { "key": "B", "text": "Membuat konten tandingan berisi perdebatan keras dengan akun penyebar hoaks tersebut" },
+      { "key": "C", "text": "Membagikan informasi itu ke grup keluarga sambil menambahkan peringatan agar tidak dipercaya" },
+      { "key": "D", "text": "Memblokir seluruh akun berita daring dan berhenti mengakses media sosial hingga pemilu selesai" },
+      { "key": "E", "text": "Menunggu aparat kepolisian menyelesaikan penyelidikan tanpa perlu melaporkan konten yang ditemukan" }
+    ],
+    "answer": "A",
+    "explanation": "Wujud bela negara di ruang siber oleh warga negara adalah tidak menyebarkan ulang hoaks, melakukan verifikasi fakta, dan menggunakan mekanisme pelaporan resmi (Bawaslu/platform) agar konten provokatif segera diturunkan tanpa memperluas jangkauannya."
+  },
+  {
+    "id": "twk-011",
+    "category": "TWK",
+    "subtopic": "Pilar Negara (Pancasila sebagai Dasar Negara)",
+    "type": "generated_hots",
+    "question": "Dalam penyusunan sebuah Rancangan Undang-Undang, DPR dan Pemerintah wajib memastikan bahwa setiap pasal yang dirumuskan tidak bertentangan dengan nilai-nilai luhur Pancasila. Hal ini menunjukkan pentingnya kedudukan Pancasila sebagai dasar negara, yaitu sebagai...",
+    "options": [
+      { "key": "A", "text": "Pandangan hidup yang membimbing perilaku sosial masyarakat sehari-hari" },
+      { "key": "B", "text": "Cita-cita hukum yang harus ditaati oleh seluruh bangsa Indonesia" },
+      { "key": "C", "text": "Identitas kebudayaan yang membedakan Indonesia dari bangsa lain" },
+      { "key": "D", "text": "Perjanjian luhur yang hanya berlaku pada masa awal kemerdekaan" },
+      { "key": "E", "text": "Alat penyaring kebudayaan asing yang masuk melalui arus globalisasi" }
+    ],
+    "answer": "B",
+    "explanation": "Dalam penyusunan undang-undang (produk hukum), Pancasila berkedudukan sebagai dasar negara, staatsfundamentalnorm, cita hukum, dan sumber dari segala sumber hukum."
+  },
+  {
+    "id": "twk-012",
+    "category": "TWK",
+    "subtopic": "Pilar Negara (Pancasila sebagai Ideologi Negara)",
+    "type": "generated_hots",
+    "question": "Perhatikan pernyataan berikut! 1) Menjadi filter terhadap masuknya budaya dan paham asing yang bertentangan dengan nilai bangsa. 2) Menjadi sumber dari segala sumber hukum tertulis maupun tidak tertulis. 3) Menunjukkan corak khas kepribadian bangsa di mata dunia internasional. 4) Menjadi pedoman dan arah pembangunan nasional menuju cita-cita kemerdekaan. Program Makan Bergizi Gratis (MBG) sebagai arah pembangunan SDM merupakan implementasi kedudukan Pancasila sebagai ideologi negara, yang ditunjukkan oleh nomor...",
+    "options": [
+      { "key": "A", "text": "1 dan 2" },
+      { "key": "B", "text": "1 dan 4" },
+      { "key": "C", "text": "2 dan 3" },
+      { "key": "D", "text": "2 dan 4" },
+      { "key": "E", "text": "3 dan 4" }
+    ],
+    "answer": "B",
+    "explanation": "Poin 1 (sebagai filter budaya asing) dan poin 4 (pedoman dan arah pembangunan nasional) merupakan peran Pancasila sebagai ideologi negara. Poin 2 merujuk pada dasar negara, sedangkan poin 3 merujuk pada kepribadian bangsa."
+  },
+  {
+    "id": "twk-013",
+    "category": "TWK",
+    "subtopic": "Pilar Negara (Pancasila)",
+    "type": "generated_hots",
+    "question": "Keberhasilan Pancasila mempersatukan ribuan pulau dengan latar belakang suku, agama, dan budaya yang beragam disebabkan oleh sifat nilai-nilai Pancasila seperti gotong-royong yang...",
+    "options": [
+      { "key": "A", "text": "Diadopsi sepenuhnya dari sistem demokrasi negara-negara Barat" },
+      { "key": "B", "text": "Bersifat tertutup sehingga menolak segala bentuk pembaruan zaman" },
+      { "key": "C", "text": "Dipaksakan secara seragam tanpa memperhatikan kearifan lokal" },
+      { "key": "D", "text": "Digali dari kepribadian dan nilai luhur bangsa Indonesia sendiri" },
+      { "key": "E", "text": "Dirumuskan khusus untuk kepentingan golongan mayoritas semata" }
+    ],
+    "answer": "D",
+    "explanation": "Nilai-nilai Pancasila bersifat inklusif, integratif, dan digali dari kepribadian serta nilai luhur bangsa Indonesia sendiri sehingga dapat diterima oleh seluruh lapisan masyarakat."
+  },
+  {
+    "id": "twk-014",
+    "category": "TWK",
+    "subtopic": "Pilar Negara (Pengamalan Sila Pancasila)",
+    "type": "generated_hots",
+    "question": "Sebagai ketua RW, Pak Darmawan menginisiasi berbagai kegiatan warga. Sikap atau tindakan Pak Darmawan yang paling tepat mencerminkan nilai sila kedua dan sila ketiga secara berurutan adalah...",
+    "options": [
+      { "key": "A", "text": "Membentuk koperasi simpan pinjam dan rutin menyelenggarakan pengajian bersama" },
+      { "key": "B", "text": "Mengadakan musyawarah bulanan dan memberikan bantuan modal kepada pedagang kecil" },
+      { "key": "C", "text": "Mendorong warga menggunakan produk lokal dan menghormati warga yang sedang beribadah" },
+      { "key": "D", "text": "Melindungi kelompok rentan di lingkungan RW dan mengadakan kerja bakti lintas RT" },
+      { "key": "E", "text": "Menghindari sikap boros dalam acara warga dan menjunjung tinggi hasil rapat RW" }
+    ],
+    "answer": "D",
+    "explanation": "Melindungi kelompok rentan mencerminkan nilai kemanusiaan (sila ke-2) dan kerja bakti lintas RT mencerminkan persatuan (sila ke-3). Adapun memberi bantuan modal usaha kepada pedagang kecil termasuk sila ke-5."
+  },
+  {
+    "id": "twk-015",
+    "category": "TWK",
+    "subtopic": "Pilar Negara (NKRI dan Sistem Pemerintahan)",
+    "type": "generated_hots",
+    "question": "Dalam menyusun Anggaran Pendapatan dan Belanja Negara (APBN), kebijakan fiskal pemerintah tidak dapat diputuskan secara sepihak oleh satu lembaga negara saja. Mekanisme ini menunjukkan prinsip...",
+    "options": [
+      { "key": "A", "text": "Pemusatan penuh kekuasaan anggaran di tangan lembaga yudikatif" },
+      { "key": "B", "text": "Kewenangan tunggal DPR untuk menjalankan program pembangunan" },
+      { "key": "C", "text": "Kerja sama dan pengawasan antara Presiden (eksekutif) dan DPR (legislatif)" },
+      { "key": "D", "text": "Kebebasan pemerintah daerah untuk menetapkan APBN tanpa persetujuan pusat" },
+      { "key": "E", "text": "Penerapan sistem parlementer murni dalam pengelolaan keuangan negara" }
+    ],
+    "answer": "C",
+    "explanation": "Setiap kebijakan strategis negara seperti RAPBN/APBN harus melalui kajian komprehensif serta kerja sama dan pengawasan antara Presiden (eksekutif) dan DPR (legislatif) sesuai UUD 1945."
+  },
+  {
+    "id": "twk-016",
+    "category": "TWK",
+    "subtopic": "Bela Negara",
+    "type": "generated_hots",
+    "question": "Pada masa perjuangan kemerdekaan, banyak pahlawan yang memilih menolak menyerahkan diri dan tetap melawan ancaman sekutu/Belanda demi kedaulatan bangsa. Implementasi semangat bela negara tersebut yang paling relevan bagi generasi muda pada masa damai sekarang adalah...",
+    "options": [
+      { "key": "A", "text": "Mengikuti upacara peringatan hari kemerdekaan sebatas formalitas agar tidak ditegur" },
+      { "key": "B", "text": "Berperan aktif dan bersemangat mengisi kemerdekaan sesuai bidang keahlian masing-masing" },
+      { "key": "C", "text": "Menghafal seluruh tanggal peristiwa pertempuran tanpa memahami nilai perjuangannya" },
+      { "key": "D", "text": "Menolak seluruh kerja sama internasional karena khawatir mengancam kedaulatan bangsa" },
+      { "key": "E", "text": "Membagikan foto pahlawan di media sosial hanya setiap tanggal 10 November" }
+    ],
+    "answer": "B",
+    "explanation": "Implementasi semangat bela negara di masa sekarang diwujudkan melalui peran aktif dalam membangun dan mengisi kemerdekaan sesuai profesi/keahlian, bukan sekadar tindakan seremonial."
+  },
+  {
+    "id": "twk-017",
+    "category": "TWK",
+    "subtopic": "Bela Negara (Sishankamrata)",
+    "type": "generated_hots",
+    "question": "Indonesia menerapkan Sistem Pertahanan dan Keamanan Rakyat Semesta (Sishankamrata) yang memiliki tiga ciri utama, yaitu kerakyatan, kesemestaan, dan kewilayahan. Maksud dari ciri kewilayahan dalam Sishankamrata adalah...",
+    "options": [
+      { "key": "A", "text": "Orientasi pertahanan diabdikan sepenuhnya oleh dan untuk kepentingan seluruh rakyat" },
+      { "key": "B", "text": "Seluruh sumber daya nasional didayagunakan secara terpadu untuk pertahanan" },
+      { "key": "C", "text": "Gelar kekuatan pertahanan dilaksanakan secara menyebar di seluruh wilayah NKRI" },
+      { "key": "D", "text": "Pertahanan negara hanya berfokus pada wilayah perbatasan darat yang rawan konflik" },
+      { "key": "E", "text": "Setiap provinsi memiliki kewenangan membentuk angkatan bersenjata daerah sendiri" }
+    ],
+    "answer": "C",
+    "explanation": "Ciri kewilayahan dalam Sishankamrata berarti gelar kekuatan pertahanan dan keamanan dilaksanakan menyebar di seluruh wilayah NKRI (darat, laut, dan udara), sesuai kondisi geografis Indonesia sebagai negara kepulauan."
+  },
+  {
+    "id": "twk-018",
+    "category": "TWK",
+    "subtopic": "Integritas (Aspek Sikap)",
+    "type": "generated_hots",
+    "question": "Suwardi Suryaningrat (Ki Hajar Dewantara) mengkritik pemerintahan Hindia Belanda melalui tulis-tulisannya. Berbagai tulisannya memuat pandangan tentang kehidupan masyarakat yang dieksploitasi oleh kolonial. Aspek sikap dalam integritas yang ditunjukkan dari narasi tersebut adalah...",
+    "options": [
+      { "key": "A", "text": "Kemandirian dalam mengelola pendidikan rakyat" },
+      { "key": "B", "text": "Kepedulian terhadap penderitaan masyarakat" },
+      { "key": "C", "text": "Kedisiplinan mematuhi tata tertib pemerintahan" },
+      { "key": "D", "text": "Kejujuran dalam menyampaikan data statistik" },
+      { "key": "E", "text": "Keberanian menghadapi ancaman penjara dan pengasingan" }
+    ],
+    "answer": "B",
+    "explanation": "Aspek sikap integritas terdiri dari berani, peduli, dan adil. Karena narasi soal menekankan penderitaan rakyat yang dieksploitasi tanpa menyebutkan adanya ancaman penjara atau pengasingan, maka aspek yang paling tepat adalah kepedulian."
+  },
+  {
+    "id": "twk-019",
+    "category": "TWK",
+    "subtopic": "Pilar Negara (Lembaga Negara)",
+    "type": "generated_hots",
+    "question": "Sesuai ketentuan UUD 1945 pascaamandemen, proses seleksi hingga penetapan Hakim Agung merupakan wujud mekanisme checks and balances yang melibatkan kerja sama tiga lembaga negara, yaitu...",
+    "options": [
+      { "key": "A", "text": "Mahkamah Agung, Mahkamah Konstitusi, dan Presiden" },
+      { "key": "B", "text": "MPR, DPR, dan Komisi Yudisial" },
+      { "key": "C", "text": "Komisi Yudisial, DPR, dan Presiden" },
+      { "key": "D", "text": "Presiden, DPD, dan Mahkamah Konstitusi" },
+      { "key": "E", "text": "DPR, DPD, dan Mahkamah Agung" }
+    ],
+    "answer": "C",
+    "explanation": "Berdasarkan Pasal 24A ayat (3) UUD 1945, calon hakim agung diusulkan oleh Komisi Yudisial (KY) kepada DPR untuk mendapatkan persetujuan dan selanjutnya ditetapkan sebagai hakim agung oleh Presiden."
+  },
+  {
+    "id": "twk-020",
+    "category": "TWK",
+    "subtopic": "Pilar Negara (UUD 1945 Pasal 29 Ayat 2)",
+    "type": "generated_hots",
+    "question": "Pasal 29 ayat (2) UUD 1945 menyatakan bahwa negara menjamin kemerdekaan tiap-tiap penduduk untuk memeluk agamanya masing-masing dan untuk beribadat menurut agamanya dan kepercayaannya itu. Konsekuensi hukum dari ketentuan tersebut bagi warga negara adalah...",
+    "options": [
+      { "key": "A", "text": "Warga negara bebas mendirikan aliran baru tanpa memperhatikan ketertiban umum" },
+      { "key": "B", "text": "Pemerintah wajib menyamakan tata cara peribadatan seluruh agama di Indonesia" },
+      { "key": "C", "text": "Hak memeluk agama boleh dibatasi jika bertentangan dengan pendapat mayoritas" },
+      { "key": "D", "text": "Setiap warga wajib menghormati kebebasan beragama orang lain secara bertanggung jawab" },
+      { "key": "E", "text": "Negara membebaskan warga untuk menolak aturan hukum yang dibuat pemerintah" }
+    ],
+    "answer": "D",
+    "explanation": "Jaminan kemerdekaan beragama dan beribadah dalam Pasal 29 ayat (2) UUD 1945 diikuti oleh kewajiban konstitusional setiap warga negara untuk saling menghormati kebebasan beragama orang lain demi menjaga ketertiban umum dan persatuan."
+  }
+]

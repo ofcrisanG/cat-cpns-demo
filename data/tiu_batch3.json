@@ -1,0 +1,274 @@
+[
+  {
+    "id": "tiu-016",
+    "category": "TIU",
+    "subtopic": "Verbal (Penalaran Induktif)",
+    "type": "generated_hots",
+    "question": "Data evaluasi produktivitas kerja selama satu semester pada tiga unit kerja berikut menunjukkan: (1) Unit Administrasi A yang menerapkan sistem kerja fleksibel (2 hari WFA) mencatat penurunan keterlambatan rapat sebesar 28% dan penyelesaian dokumen tepat waktu naik dari 82% menjadi 93%; (2) Unit Administrasi B dengan kebijakan serupa mencatat kenaikan penyelesaian dokumen tepat waktu dari 80% menjadi 91%; (3) Unit Administrasi C yang tetap menerapkan 100% kehadiran fisik tanpa opsi WFA mengalami stagnasi penyelesaian dokumen tepat waktu di angka 79%. Generalisasi yang paling berpeluang benar adalah...",
+    "options": [
+      { "key": "A", "text": "Seluruh unit pemerintahan di Indonesia dipastikan mencapai ketepatan waktu di atas 90% apabila menerapkan kebijakan WFA penuh." },
+      { "key": "B", "text": "Kebijakan kerja fleksibel (WFA parsial) berpeluang besar meningkatkan ketepatan waktu penyelesaian dokumen dibandingkan pola kerja fisik penuh." },
+      { "key": "C", "text": "Pegawai di Unit Administrasi C tidak memiliki keterampilan komputer yang memadai untuk bekerja dari rumah." },
+      { "key": "D", "text": "Kebijakan WFA menjadi satu-satunya faktor yang menentukan kinerja dan kepuasan kerja pegawai negeri." },
+      { "key": "E", "text": "Penurunan keterlambatan rapat di Unit A membuktikan bahwa rapat luring selalu tidak efektif." }
+    ],
+    "answer": "B",
+    "explanation": "Unit A dan B (perlakuan WFA parsial) sama-sama mengalami peningkatan signifikan dibandingkan Unit C (kelompok pembanding tanpa WFA). Opsi B paling proporsional dengan penanda probabilistik ('berpeluang besar'). Opsi A, D, dan E jebakan klaim absolut ('seluruh', 'dipastikan', 'satu-satunya', 'selalu'), sedangkan C adalah asumsi di luar data."
+  },
+  {
+    "id": "tiu-017",
+    "category": "TIU",
+    "subtopic": "Verbal (Penalaran Induktif)",
+    "type": "generated_hots",
+    "question": "Sebuah gedung kantor mencatat konsumsi listrik bulanan selama lima bulan berturut-turut: Bulan 1 (12.400 kWh), Bulan 2 (12.600 kWh), Bulan 3 (10.800 kWh), Bulan 4 (10.200 kWh), dan Bulan 5 (9.900 kWh). Diketahui pada awal Bulan 3 gedung tersebut mengganti seluruh lampu lorong dengan LED sensor gerak dan memasang pengatur suhu otomatis pada AC. Kesimpulan induktif yang paling tepat berdasarkan data tersebut adalah...",
+    "options": [
+      { "key": "A", "text": "Penggunaan LED sensor gerak dan pengatur suhu AC otomatis cenderung membantu menurunkan konsumsi listrik gedung secara bertahap." },
+      { "key": "B", "text": "Pada Bulan 6, konsumsi listrik gedung tersebut dipastikan turun menjadi 0 kWh." },
+      { "key": "C", "text": "Konsumsi listrik pada Bulan 1 dan Bulan 2 tinggi karena jumlah pegawai kantor saat itu dua kali lebih banyak." },
+      { "key": "D", "text": "Tanpa penggantian lampu LED, penghematan listrik mustahil dilakukan di gedung perkantoran mana pun." },
+      { "key": "E", "text": "Kenaikan dari Bulan 1 ke Bulan 2 menunjukkan bahwa pengatur suhu otomatis sudah rusak sejak sebelum dipasang." }
+    ],
+    "answer": "A",
+    "explanation": "Penurunan tajam mulai terjadi tepat pada Bulan 3 (12.600 → 10.800 → 10.200 → 9.900 kWh) bersamaan dengan intervensi perangkat hemat energi. Opsi A menggunakan bahasa probabilistik ('cenderung'). Opsi B dan D klaim absolut, C asumsi tanpa dasar, dan E keliru secara kronologis."
+  },
+  {
+    "id": "tiu-018",
+    "category": "TIU",
+    "subtopic": "Verbal (Penalaran Induktif)",
+    "type": "generated_hots",
+    "question": "Kepala dinas menyatakan bahwa program pelatihan literasi digital gratis bagi pelaku UMKM telah berhasil meningkatkan omzet daring karena data menunjukkan omzet rata-rata peserta naik 20% setelah pelatihan. Pernyataan berikut yang paling **memperlemah** argumen kepala dinas tersebut adalah...",
+    "options": [
+      { "key": "A", "text": "Seluruh peserta pelatihan memberikan penilaian sangat puas terhadap materi yang disampaikan narasumber." },
+      { "key": "B", "text": "Pada periode yang sama, pelaku UMKM nonpeserta pelatihan juga mengalami kenaikan omzet daring sebesar 22% akibat promo besar nasional di lokapasar." },
+      { "key": "C", "text": "Pelatihan tersebut diselenggarakan selama tiga hari berturut-turut dengan modul pemasaran media sosial." },
+      { "key": "D", "text": "Sebanyak 85% peserta berhasil membuka akun toko daring baru dalam waktu dua minggu seusai pelatihan." },
+      { "key": "E", "text": "Dinas berencana menambah kuota peserta pelatihan literasi digital pada anggaran tahun depan." }
+    ],
+    "answer": "B",
+    "explanation": "Untuk memperlemah klaim kausalitas ('pelatihan menyebabkan omzet naik 20%'), tunjukkan bahwa kelompok pembanding yang tidak ikut pelatihan justru mengalami hasil serupa atau lebih tinggi. Opsi B langsung mematahkan klaim dengan menghadirkan faktor eksternal (promo nasional) dan kelompok kontrol (nonpeserta naik 22%)."
+  },
+  {
+    "id": "tiu-019",
+    "category": "TIU",
+    "subtopic": "Verbal (Silogisme)",
+    "type": "generated_hots",
+    "question": "Semua berkas pengadaan yang telah disetujui panitia diunggah ke portal transparansi. Sebagian berkas yang tersimpan di lemari arsip belum diunggah ke portal transparansi. Kesimpulan yang pasti benar adalah...",
+    "options": [
+      { "key": "A", "text": "Tidak ada berkas yang disetujui panitia tersimpan di lemari arsip." },
+      { "key": "B", "text": "Sebagian berkas yang tersimpan di lemari arsip belum disetujui panitia." },
+      { "key": "C", "text": "Semua berkas yang tersimpan di lemari arsip telah disetujui panitia." },
+      { "key": "D", "text": "Sebagian berkas yang belum diunggah ke portal transparansi telah disetujui panitia." },
+      { "key": "E", "text": "Semua berkas yang diunggah ke portal transparansi pasti berasal dari lemari arsip." }
+    ],
+    "answer": "B",
+    "explanation": "Premis 1: Semua A (disetujui panitia) adalah B (diunggah). Premis 2: Sebagian C (tersimpan di lemari arsip) bukan B. Karena setiap A wajib B, maka sebagian C yang bukan B tersebut pasti bukan A (belum disetujui panitia)."
+  },
+  {
+    "id": "tiu-020",
+    "category": "TIU",
+    "subtopic": "Verbal (Silogisme)",
+    "type": "generated_hots",
+    "question": "Jika sistem cadangan listrik aktif, server pelayanan publik tetap berjalan normal. Jika server pelayanan publik tetap berjalan normal, warga tetap dapat mencetak antrean daring. Diketahui saat ini warga tidak dapat mencetak antrean daring. Kesimpulan yang pasti benar adalah...",
+    "options": [
+      { "key": "A", "text": "Sistem cadangan listrik aktif tetapi jaringan internet sedang gangguan." },
+      { "key": "B", "text": "Server pelayanan publik sedang berjalan normal dengan kapasitas terbatas." },
+      { "key": "C", "text": "Sistem cadangan listrik tidak aktif." },
+      { "key": "D", "text": "Warga memilih datang langsung tanpa mengambil antrean daring." },
+      { "key": "E", "text": "Jika sistem cadangan listrik tidak aktif, warga pasti tetap dapat mencetak antrean daring." }
+    ],
+    "answer": "C",
+    "explanation": "Rantai implikasi: P → Q dan Q → R menghasilkan P → R. Fakta: ~R (warga tidak dapat mencetak antrean daring). Dengan Modus Tollens, kesimpulan pasti benar adalah ~Q (server tidak berjalan normal) dan ~P (sistem cadangan listrik tidak aktif)."
+  },
+  {
+    "id": "tiu-021",
+    "category": "TIU",
+    "subtopic": "Verbal (Silogisme)",
+    "type": "generated_hots",
+    "question": "Pernyataan yang ekuivalen (setara secara logika) dengan kalimat \"Jika laporan bulanan selesai tepat waktu, maka tim memperoleh insentif kinerja\" adalah...",
+    "options": [
+      { "key": "A", "text": "Jika laporan bulanan tidak selesai tepat waktu, maka tim tidak memperoleh insentif kinerja." },
+      { "key": "B", "text": "Jika tim memperoleh insentif kinerja, maka laporan bulanan selesai tepat waktu." },
+      { "key": "C", "text": "Laporan bulanan selesai tepat waktu dan tim tidak memperoleh insentif kinerja." },
+      { "key": "D", "text": "Jika tim tidak memperoleh insentif kinerja, maka laporan bulanan tidak selesai tepat waktu." },
+      { "key": "E", "text": "Laporan bulanan selesai tepat waktu atau tim tidak memperoleh insentif kinerja." }
+    ],
+    "answer": "D",
+    "explanation": "Pernyataan implikasi P → Q selalu ekuivalen dengan kontraposisinya (~Q → ~P) serta disjungsi (~P ∨ Q). Opsi D adalah kontraposisi yang tepat. Opsi A (invers) dan B (konvers) adalah sesat pikir umum yang tidak ekuivalen."
+  },
+  {
+    "id": "tiu-022",
+    "category": "TIU",
+    "subtopic": "Verbal (Penalaran Analitis)",
+    "type": "generated_hots",
+    "question": "Dalam simulasi evaluasi kinerja lima pegawai—Fajar, Gita, Hadi, Intan, dan Joko—diperoleh urutan nilai tanpa ada yang sama: (1) Nilai Gita lebih tinggi daripada Fajar, tetapi lebih rendah daripada Intan; (2) Nilai Hadi lebih tinggi daripada Intan; (3) Nilai Joko berada di antara nilai Fajar dan Gita. Siapakah yang memperoleh nilai tertinggi kedua?",
+    "options": [
+      { "key": "A", "text": "Fajar" },
+      { "key": "B", "text": "Gita" },
+      { "key": "C", "text": "Hadi" },
+      { "key": "D", "text": "Intan" },
+      { "key": "E", "text": "Joko" }
+    ],
+    "answer": "D",
+    "explanation": "Dari (1) dan (2): Hadi > Intan > Gita > Fajar. Dari (3), Joko berada di antara Gita dan Fajar sehingga urutan lengkap dari tertinggi ke terendah adalah: Hadi > Intan > Gita > Joko > Fajar. Maka nilai tertinggi kedua adalah Intan (D)."
+  },
+  {
+    "id": "tiu-023",
+    "category": "TIU",
+    "subtopic": "Verbal (Penalaran Analitis)",
+    "type": "generated_hots",
+    "question": "Dari lima pegawai (K, L, M, N, dan O), akan dipilih tepat tiga orang untuk membentuk tim survei lapangan dengan syarat: (1) Jika K dipilih, maka M tidak boleh dipilih; (2) Jika L tidak dipilih, maka N harus dipilih; (3) O wajib masuk dalam tim. Jika K terpilih dalam tim, siapakah dua anggota lainnya yang **pasti** bisa melengkapi susunan tim secara valid?",
+    "options": [
+      { "key": "A", "text": "M dan O" },
+      { "key": "B", "text": "L dan O" },
+      { "key": "C", "text": "M dan N" },
+      { "key": "D", "text": "L dan M" },
+      { "key": "E", "text": "L dan N" }
+    ],
+    "answer": "B",
+    "explanation": "Karena K dipilih dan O wajib (syarat 3), sudah ada 2 anggota: {K, O}. Tersisa 1 kursi. Syarat (1) melarang M ikut bersama K, jadi tersisa pilihan L atau N. Jika N dipilih tanpa L, tidak melanggar syarat (2); jika L dipilih, juga tidak melanggar syarat (2). Di antara opsi A–E, satu-satunya yang mencantumkan dua anggota pendamping K yang valid dan menyertakan O (tanpa M) adalah L dan O (B)."
+  },
+  {
+    "id": "tiu-024",
+    "category": "TIU",
+    "subtopic": "Numerik (Berhitung)",
+    "type": "generated_hots",
+    "question": "Hasil dari (0,75 × 80) + (2/5 × 45) − (15% × 200) adalah...",
+    "options": [
+      { "key": "A", "text": "38" },
+      { "key": "B", "text": "42" },
+      { "key": "C", "text": "48" },
+      { "key": "D", "text": "52" },
+      { "key": "E", "text": "60" }
+    ],
+    "answer": "C",
+    "explanation": "Hitung tiap suku: 0,75 × 80 = (3/4) × 80 = 60; (2/5) × 45 = 18; 15% × 200 = 30. Jadi 60 + 18 − 30 = 48."
+  },
+  {
+    "id": "tiu-025",
+    "category": "TIU",
+    "subtopic": "Numerik (Berhitung)",
+    "type": "generated_hots",
+    "question": "Nilai dari (18² − 12²) ÷ 15 adalah...",
+    "options": [
+      { "key": "A", "text": "6" },
+      { "key": "B", "text": "12" },
+      { "key": "C", "text": "15" },
+      { "key": "D", "text": "18" },
+      { "key": "E", "text": "24" }
+    ],
+    "answer": "B",
+    "explanation": "Gunakan identitas selisih kuadrat a² − b² = (a − b)(a + b): (18 − 12)(18 + 12) ÷ 15 = (6 × 30) ÷ 15 = 180 ÷ 15 = 12."
+  },
+  {
+    "id": "tiu-026",
+    "category": "TIU",
+    "subtopic": "Numerik (Deret Angka)",
+    "type": "generated_hots",
+    "question": "Tentukan suku selanjutnya pada barisan angka berikut: 5, 7, 11, 19, 35, 67, ...",
+    "options": [
+      { "key": "A", "text": "99" },
+      { "key": "B", "text": "115" },
+      { "key": "C", "text": "127" },
+      { "key": "D", "text": "131" },
+      { "key": "E", "text": "134" }
+    ],
+    "answer": "D",
+    "explanation": "Selisih antar suku selalu dikalikan 2: +2, +4, +8, +16, +32. Maka selisih berikutnya adalah +64, sehingga 67 + 64 = 131."
+  },
+  {
+    "id": "tiu-027",
+    "category": "TIU",
+    "subtopic": "Numerik (Deret Angka)",
+    "type": "generated_hots",
+    "question": "Tentukan angka yang tepat untuk melanjutkan deret: 4, 20, 8, 17, 16, 14, 32, ...",
+    "options": [
+      { "key": "A", "text": "11" },
+      { "key": "B", "text": "12" },
+      { "key": "C", "text": "29" },
+      { "key": "D", "text": "35" },
+      { "key": "E", "text": "64" }
+    ],
+    "answer": "A",
+    "explanation": "Ini adalah deret larik ganda (loncat satu suku): posisi ganjil (4, 8, 16, 32) dikalikan 2; posisi genap (20, 17, 14, ...) selalu dikurangi 3. Jadi suku kedelapan = 14 − 3 = 11."
+  },
+  {
+    "id": "tiu-028",
+    "category": "TIU",
+    "subtopic": "Numerik (Perbandingan Kuantitatif 3 Data)",
+    "type": "generated_hots",
+    "question": "Diketahui tiga besaran kuantitatif: P = 1/3 dari 135, Q = 30% dari 160, dan R = 5/8 × 72. Hubungan yang tepat di antara P, Q, dan R adalah...",
+    "options": [
+      { "key": "A", "text": "P < R < Q" },
+      { "key": "B", "text": "P = R < Q" },
+      { "key": "C", "text": "Q < P = R" },
+      { "key": "D", "text": "P = Q < R" },
+      { "key": "E", "text": "P = Q = R" }
+    ],
+    "answer": "B",
+    "explanation": "Hitung masing-masing: P = 135 ÷ 3 = 45; Q = 0,3 × 160 = 48; R = (5/8) × 72 = 5 × 9 = 45. Karena 45 = 45 < 48, maka hubungan eksaknya adalah P = R < Q."
+  },
+  {
+    "id": "tiu-029",
+    "category": "TIU",
+    "subtopic": "Numerik (Kecukupan Data)",
+    "type": "generated_hots",
+    "question": "Harga satu buku tulis (x) dan satu pulpen (y) berupa bilangan bulat ribuan rupiah. Pertanyaan: Berapa harga satu buku tulis? Pernyataan (1): Harga 2 buku tulis dan 3 pulpen adalah Rp28.000. Pernyataan (2): Seorang pembeli membayar 4 buku tulis dan 6 pulpen dengan uang Rp100.000 dan menerima kembalian Rp44.000. Putuskan kecukupan pernyataan tersebut!",
+    "options": [
+      { "key": "A", "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup." },
+      { "key": "B", "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup." },
+      { "key": "C", "text": "DUA pernyataan BERSAMA-SAMA cukup, tetapi SATU pernyataan SAJA tidak cukup." },
+      { "key": "D", "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup." },
+      { "key": "E", "text": "Pernyataan (1) dan pernyataan (2) tidak cukup." }
+    ],
+    "answer": "E",
+    "explanation": "Pernyataan (1): 2x + 3y = 28.000. Pernyataan (2): 4x + 6y = 100.000 − 44.000 = 56.000, yang jika dibagi 2 kembali menjadi persamaan identik 2x + 3y = 28.000. Ini adalah jebakan duplikasi aljabar—karena tetap hanya ada satu persamaan untuk dua variabel dengan beberapa pasangan bulat valid (misalnya x=5.000, y=6.000 atau x=8.000, y=4.000), maka keduanya tidak cukup."
+  },
+  {
+    "id": "tiu-030",
+    "category": "TIU",
+    "subtopic": "Numerik (Soal Cerita)",
+    "type": "generated_hots",
+    "question": "Persediaan pakan di sebuah peternakan cukup untuk memberi makan 24 ekor sapi selama 15 hari. Jika pemilik peternakan menjual 4 ekor sapinya sebelum pakan mulai dipakai, berapa hari persediaan pakan tersebut akan habis?",
+    "options": [
+      { "key": "A", "text": "12 hari" },
+      { "key": "B", "text": "16 hari" },
+      { "key": "C", "text": "18 hari" },
+      { "key": "D", "text": "20 hari" },
+      { "key": "E", "text": "24 hari" }
+    ],
+    "answer": "C",
+    "explanation": "Ini adalah perbandingan berbalik nilai (makin sedikit sapi, makin lama pakan habis). Total porsi = 24 × 15 = 360 sapi-hari. Sisa sapi = 24 − 4 = 20 ekor. Lama habis = 360 ÷ 20 = 18 hari. Jebakan opsi A (12 hari) terjadi jika memakai perbandingan senilai."
+  },
+  {
+    "id": "tiu-031",
+    "category": "TIU",
+    "subtopic": "Numerik (Soal Cerita)",
+    "type": "generated_hots",
+    "question": "Mobil A berangkat dari kota P menuju kota Q pukul 07.00 dengan kecepatan rata-rata 60 km/jam. Setengah jam kemudian, Mobil B berangkat dari kota P menuju kota Q melalui rute yang sama dengan kecepatan rata-rata 80 km/jam. Pada pukul berapakah Mobil B tepat menyusul Mobil A?",
+    "options": [
+      { "key": "A", "text": "08.00" },
+      { "key": "B", "text": "08.30" },
+      { "key": "C", "text": "08.45" },
+      { "key": "D", "text": "09.00" },
+      { "key": "E", "text": "09.30" }
+    ],
+    "answer": "D",
+    "explanation": "Saat Mobil B berangkat pukul 07.30, Mobil A sudah melaju 0,5 jam sehingga selisih jarak awal = 0,5 × 60 = 30 km. Selisih kecepatan = 80 − 60 = 20 km/jam. Waktu menyusul = 30 ÷ 20 = 1,5 jam (1 jam 30 menit). Jadi Mobil B menyusul pukul 07.30 + 1 jam 30 menit = 09.00."
+  },
+  {
+    "id": "tiu-032",
+    "category": "TIU",
+    "subtopic": "Numerik (Soal Cerita)",
+    "type": "generated_hots",
+    "question": "Nilai rata-rata ujian 8 orang peserta adalah 75. Setelah nilai 2 orang peserta susulan digabungkan, rata-rata keseluruhan berubah menjadi 78. Berapakah nilai rata-rata dari 2 orang peserta susulan tersebut?",
+    "options": [
+      { "key": "A", "text": "81" },
+      { "key": "B", "text": "84" },
+      { "key": "C", "text": "86" },
+      { "key": "D", "text": "88" },
+      { "key": "E", "text": "90" }
+    ],
+    "answer": "E",
+    "explanation": "Total nilai awal (8 peserta) = 8 × 75 = 600. Total nilai akhir (10 peserta) = 10 × 78 = 780. Jumlah nilai 2 peserta susulan = 780 − 600 = 180. Rata-rata kedua peserta susulan = 180 ÷ 2 = 90."
+  }
+]

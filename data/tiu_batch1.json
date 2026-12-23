@@ -1,0 +1,82 @@
+[
+  {
+    "id": "tiu-001",
+    "category": "TIU",
+    "subtopic": "Verbal (Penalaran Induktif)",
+    "type": "generated_hots",
+    "question": "Perhatikan laporan evaluasi layanan perizinan selama enam bulan terakhir di tiga dinas berikut: (1) Dinas X menerapkan sistem antrean daring dan verifikasi berkas digital sehingga rata-rata waktu tunggu turun 32% serta tingkat kepuasan pemohon naik menjadi 88%; (2) Dinas Y menerapkan sistem serupa sehingga waktu tunggu turun 26% dan kepuasan pemohon naik menjadi 84%; (3) Dinas Z yang tetap memakai pendaftaran manual mengalami kenaikan waktu tunggu sebesar 12% akibat lonjakan pemohon pada triwulan kedua. Generalisasi yang paling berpeluang benar berdasarkan data tersebut adalah...",
+    "options": [
+      { "key": "A", "text": "Seluruh dinas di Indonesia dipastikan akan mencapai kepuasan publik di atas 85% apabila beralih ke sistem antrean daring." },
+      { "key": "B", "text": "Digitalisasi antrean dan verifikasi berkas berpeluang besar memangkas waktu tunggu serta meningkatkan kepuasan pemohon dibandingkan layanan manual." },
+      { "key": "C", "text": "Kenaikan waktu tunggu di Dinas Z disebabkan oleh rendahnya kedisiplinan pegawai loket saat melayani lonjakan pemohon." },
+      { "key": "D", "text": "Pemohon di Dinas X dan Dinas Y memiliki tingkat literasi digital yang jauh lebih tinggi dibandingkan pemohon di Dinas Z." },
+      { "key": "E", "text": "Penggunaan layanan manual tidak akan pernah mampu melayani lonjakan pemohon di instansi pemerintahan mana pun." }
+    ],
+    "answer": "B",
+    "explanation": "Dinas X dan Y berperan sebagai kelompok perlakuan (digital) yang sama-sama membaik, sedangkan Dinas Z adalah pembanding (manual). Opsi B paling tepat karena proporsional dan memakai penanda probabilistik ('berpeluang besar'). Opsi A dan E jebakan klaim absolut ('seluruh', 'dipastikan', 'tidak akan pernah'), sedangkan C dan D merupakan asumsi di luar data."
+  },
+  {
+    "id": "tiu-002",
+    "category": "TIU",
+    "subtopic": "Verbal (Silogisme)",
+    "type": "generated_hots",
+    "question": "Jika seorang pegawai menyelesaikan pelatihan SPBE, ia memperoleh akses sistem pelaporan terintegrasi. Semua pegawai yang memperoleh akses sistem pelaporan terintegrasi wajib menandatangani pakta kerahasiaan data. Dimas adalah seorang pegawai yang belum menandatangani pakta kerahasiaan data. Kesimpulan yang pasti benar adalah...",
+    "options": [
+      { "key": "A", "text": "Dimas sedang mengikuti pelatihan SPBE pada bulan ini." },
+      { "key": "B", "text": "Dimas memperoleh akses sistem pelaporan terintegrasi tanpa tanda tangan." },
+      { "key": "C", "text": "Dimas menolak aturan kerahasiaan data yang berlaku di instansinya." },
+      { "key": "D", "text": "Dimas belum menyelesaikan pelatihan SPBE." },
+      { "key": "E", "text": "Sebagian pegawai yang mengikuti pelatihan SPBE tidak menandatangani pakta kerahasiaan data." }
+    ],
+    "answer": "D",
+    "explanation": "Misalkan P = menyelesaikan pelatihan SPBE, Q = memperoleh akses sistem, R = wajib menandatangani pakta. Rantai implikasi: P → Q dan Q → R menghasilkan P → R. Fakta: ~R (Dimas belum menandatangani pakta). Dengan Modus Tollens, kesimpulan yang pasti benar adalah ~Q dan ~P (Dimas belum menyelesaikan pelatihan SPBE). Opsi A dan C adalah asumsi luar teks, sedangkan B dan E bertentangan dengan premis."
+  },
+  {
+    "id": "tiu-003",
+    "category": "TIU",
+    "subtopic": "Verbal (Penalaran Analitis)",
+    "type": "generated_hots",
+    "question": "Empat agenda kantor—Audit, Rapat, Bimtek, dan Wawancara—dijadwalkan masing-masing satu kali pada hari Senin hingga Kamis. Ketentuannya: (1) Audit dilaksanakan tepat sehari sebelum Rapat; (2) Wawancara tidak dilaksanakan pada hari Senin; (3) Bimtek dilaksanakan setelah Rapat. Pernyataan yang pasti benar adalah...",
+    "options": [
+      { "key": "A", "text": "Audit dilaksanakan pada hari Senin." },
+      { "key": "B", "text": "Bimtek dilaksanakan pada hari Rabu." },
+      { "key": "C", "text": "Wawancara dilaksanakan pada hari Kamis." },
+      { "key": "D", "text": "Rapat dilaksanakan pada hari Rabu." },
+      { "key": "E", "text": "Bimtek dilaksanakan sebelum Wawancara." }
+    ],
+    "answer": "A",
+    "explanation": "Karena Audit tepat sehari sebelum Rapat (A-R) dan Bimtek setelah Rapat, kemungkinan pasangan (A, R) adalah (Senin, Selasa) atau (Selasa, Rabu). Jika (Selasa, Rabu), maka Bimtek wajib Kamis dan tersisa Senin untuk Wawancara—melanggar syarat (2). Jadi hanya ada dua susunan valid: [Senin: Audit, Selasa: Rapat, Rabu: Bimtek, Kamis: Wawancara] atau [Senin: Audit, Selasa: Rapat, Rabu: Wawancara, Kamis: Bimtek]. Di kedua susunan, Audit pasti hari Senin."
+  },
+  {
+    "id": "tiu-004",
+    "category": "TIU",
+    "subtopic": "Numerik (Perbandingan Kuantitatif 3 Data)",
+    "type": "generated_hots",
+    "question": "Diketahui tiga data kuantitatif berikut: P = 25% dari 160, Q = 5/6 dari 54, dan R = 7/8 × 48. Hubungan yang tepat di antara P, Q, dan R adalah...",
+    "options": [
+      { "key": "A", "text": "P < Q < R" },
+      { "key": "B", "text": "P < R < Q" },
+      { "key": "C", "text": "R < P < Q" },
+      { "key": "D", "text": "Q < R < P" },
+      { "key": "E", "text": "P = R < Q" }
+    ],
+    "answer": "B",
+    "explanation": "Sederhanakan tiap nilai: P = (1/4) × 160 = 40; Q = (5/6) × 54 = 5 × 9 = 45; R = (7/8) × 48 = 7 × 6 = 42. Karena 40 < 42 < 45, maka hubungan eksaknya adalah P < R < Q."
+  },
+  {
+    "id": "tiu-005",
+    "category": "TIU",
+    "subtopic": "Numerik (Soal Cerita)",
+    "type": "generated_hots",
+    "question": "Sebuah proyek pemeliharaan saluran air direncanakan selesai dalam 24 hari oleh 12 pekerja. Setelah berjalan selama 8 hari, pekerjaan terpaksa dihentikan selama 4 hari akibat hujan deras. Agar proyek tetap selesai tepat waktu sesuai rencana awal, berapa tambahan pekerja yang diperlukan?",
+    "options": [
+      { "key": "A", "text": "3 orang" },
+      { "key": "B", "text": "4 orang" },
+      { "key": "C", "text": "6 orang" },
+      { "key": "D", "text": "12 orang" },
+      { "key": "E", "text": "16 orang" }
+    ],
+    "answer": "B",
+    "explanation": "Sisa waktu normal adalah 24 − 8 = 16 hari, sehingga sisa beban kerja = 16 × 12 = 192 orang-hari. Karena terhenti 4 hari, sisa waktu efektif tinggal 16 − 4 = 12 hari. Total pekerja yang dibutuhkan = 192 ÷ 12 = 16 orang. Tambahan pekerja = 16 − 12 = 4 orang. Jebakan paling sering ada pada opsi E (16 orang) yang merupakan total pekerja, bukan tambahannya."
+  }
+]

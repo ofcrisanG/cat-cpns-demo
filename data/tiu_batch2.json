@@ -1,0 +1,162 @@
+[
+  {
+    "id": "tiu-006",
+    "category": "TIU",
+    "subtopic": "Verbal (Penalaran Induktif)",
+    "type": "generated_hots",
+    "question": "Laporan dinas kesehatan mencatat data tiga kelurahan selama musim hujan: (1) Kelurahan Mawar yang warganya mayoritas memakai air bersih perpipaan (PDAM) hanya mengalami kenaikan kasus diare sebesar 2%; (2) Kelurahan Melati yang 80% warganya masih memakai sumur dangkal dekat saluran pembuangan mengalami lonjakan kasus diare sebesar 31%; (3) Kelurahan Anggrek yang baru mengoperasikan filter air komunal mengalami penurunan kasus diare sebesar 12% dibanding tahun lalu. Kesimpulan induktif yang paling berpeluang benar adalah...",
+    "options": [
+      { "key": "A", "text": "Seluruh warga yang memakai sumur dangkal dipastikan akan terserang diare setiap musim hujan." },
+      { "key": "B", "text": "Kenaikan kasus diare di Kelurahan Melati disebabkan oleh rendahnya jumlah apotek di wilayah tersebut." },
+      { "key": "C", "text": "Akses terhadap sumber air bersih terolah berpeluang besar menekan risiko lonjakan kasus diare saat musim hujan." },
+      { "key": "D", "text": "Pemerintah kota tidak perlu lagi menyediakan fasilitas kesehatan di kelurahan yang sudah terpasang jaringan PDAM." },
+      { "key": "E", "text": "Penggunaan filter air komunal selalu lebih efektif dibandingkan jaringan PDAM dalam segala kondisi cuaca." }
+    ],
+    "answer": "C",
+    "explanation": "Data menunjukkan perbandingan antara kelompok pembanding (PDAM/filter air komunal) yang stabil atau menurun dengan kelompok sumur dangkal yang melonjak tajam. Opsi C paling sahih karena proporsional dan memakai penanda probabilistik ('berpeluang besar'). Opsi A, D, dan E jebakan klaim absolut, sedangkan B asumsi di luar data."
+  },
+  {
+    "id": "tiu-007",
+    "category": "TIU",
+    "subtopic": "Verbal (Penalaran Induktif)",
+    "type": "generated_hots",
+    "question": "Data pemantauan layanan pengaduan warga selama empat bulan berturut-turut menunjukkan tren berikut: Bulan 1 (200 laporan masuk, rata-rata selesai 5 hari), Bulan 2 (215 laporan masuk, rata-rata selesai 4 hari), Bulan 3 (240 laporan masuk, rata-rata selesai 3 hari), Bulan 4 (250 laporan masuk, rata-rata selesai 3 hari). Diketahui sejak awal Bulan 2, unit pengaduan menambahkan sistem klasifikasi otomatis berbasis kata kunci. Penjelasan yang paling mungkin menjelaskan tren tersebut adalah...",
+    "options": [
+      { "key": "A", "text": "Sistem klasifikasi otomatis cenderung membantu mempercepat penyelesaian laporan meskipun volume pengaduan terus meningkat." },
+      { "key": "B", "text": "Pada Bulan 5, rata-rata waktu penyelesaian laporan dipastikan turun menjadi kurang dari 1 hari." },
+      { "key": "C", "text": "Penambahan sistem otomatis menjadi satu-satunya penyebab kenaikan jumlah laporan warga dari 200 menjadi 250." },
+      { "key": "D", "text": "Kualitas penanganan aduan pada Bulan 4 pasti lebih buruk karena diselesaikan lebih cepat daripada Bulan 1." },
+      { "key": "E", "text": "Pegawai pengaduan tidak lagi perlu membaca isi laporan warga sejak sistem otomatis diaktifkan." }
+    ],
+    "answer": "A",
+    "explanation": "Fakta kunci adalah volume laporan naik (200 → 250), tetapi waktu penyelesaian justru turun stabil (5 → 4 → 3 → 3 hari) tepat sejak sistem klasifikasi otomatis diaktifkan. Opsi A proporsional dan menggunakan kata 'cenderung'. Opsi B dan D klaim absolut, C kausalitas keliru tanpa dasar, dan E asumsi ekstrem di luar data."
+  },
+  {
+    "id": "tiu-008",
+    "category": "TIU",
+    "subtopic": "Verbal (Silogisme)",
+    "type": "generated_hots",
+    "question": "Semua berkas pengajuan yang sah telah diverifikasi oleh kepala seksi. Sebagian berkas yang masuk ke meja arsip belum diverifikasi oleh kepala seksi. Kesimpulan yang pasti benar adalah...",
+    "options": [
+      { "key": "A", "text": "Semua berkas yang masuk ke meja arsip bukan berkas pengajuan yang sah." },
+      { "key": "B", "text": "Sebagian berkas pengajuan yang sah belum diverifikasi oleh kepala seksi." },
+      { "key": "C", "text": "Semua berkas yang diverifikasi oleh kepala seksi pasti masuk ke meja arsip." },
+      { "key": "D", "text": "Sebagian berkas yang masuk ke meja arsip bukan berkas pengajuan yang sah." },
+      { "key": "E", "text": "Tidak ada berkas pengajuan yang sah berada di meja arsip." }
+    ],
+    "answer": "D",
+    "explanation": "Premis 1: Semua A (berkas sah) adalah B (diverifikasi). Premis 2: Sebagian C (berkas di meja arsip) bukan B. Karena setiap A pasti B, maka sebagian C yang bukan B tersebut pasti bukan A. Kesimpulan pasti benar: Sebagian berkas yang masuk ke meja arsip bukan berkas pengajuan yang sah (D)."
+  },
+  {
+    "id": "tiu-009",
+    "category": "TIU",
+    "subtopic": "Verbal (Silogisme)",
+    "type": "generated_hots",
+    "question": "Jika anggaran pemeliharaan disetujui, gedung arsip akan direnovasi pada triwulan ini. Jika gedung arsip direnovasi pada triwulan ini, layanan peminjaman dialihkan ke gedung sementara. Faktanya, layanan peminjaman tidak dialihkan ke gedung sementara. Kesimpulan yang pasti benar adalah...",
+    "options": [
+      { "key": "A", "text": "Gedung arsip sedang dalam proses renovasi sebagian." },
+      { "key": "B", "text": "Anggaran pemeliharaan tidak disetujui." },
+      { "key": "C", "text": "Anggaran pemeliharaan sudah disetujui tetapi gedungnya belum rusak." },
+      { "key": "D", "text": "Layanan peminjaman dihentikan sementara karena renovasi tertunda." },
+      { "key": "E", "text": "Gedung sementara sedang digunakan oleh unit kerja lain." }
+    ],
+    "answer": "B",
+    "explanation": "Rantai implikasi: P → Q dan Q → R menghasilkan P → R. Fakta: ~R (layanan peminjaman tidak dialihkan). Dengan Modus Tollens, kesimpulan pasti benar adalah ~Q (gedung arsip tidak direnovasi) dan ~P (anggaran pemeliharaan tidak disetujui)."
+  },
+  {
+    "id": "tiu-010",
+    "category": "TIU",
+    "subtopic": "Verbal (Penalaran Analitis)",
+    "type": "generated_hots",
+    "question": "Lima pegawai—Andi, Budi, Citra, Dina, dan Eka—duduk berderet pada lima kursi bernomor 1 hingga 5 dari kiri ke kanan. Ketentuannya: (1) Citra duduk di kursi nomor 3; (2) Andi duduk tepat di sebelah kiri Dina; (3) Eka tidak duduk di kursi paling kanan; (4) Budi duduk di kursi paling kanan (nomor 5). Siapakah yang duduk di kursi nomor 4?",
+    "options": [
+      { "key": "A", "text": "Andi" },
+      { "key": "B", "text": "Budi" },
+      { "key": "C", "text": "Citra" },
+      { "key": "D", "text": "Dina" },
+      { "key": "E", "text": "Eka" }
+    ],
+    "answer": "E",
+    "explanation": "Dari syarat (1) dan (4), susunan sementara adalah [_, _, Citra, _, Budi]. Syarat (2) mengharuskan Andi tepat di kiri Dina (berdampingan), sehingga satu-satunya pasangan kursi bersebelahan yang tersisa adalah nomor 1 dan 2 (Andi = 1, Dina = 2). Tersisa kursi nomor 4 untuk Eka. Susunan lengkap: [Andi, Dina, Citra, Eka, Budi]."
+  },
+  {
+    "id": "tiu-011",
+    "category": "TIU",
+    "subtopic": "Numerik (Berhitung)",
+    "type": "generated_hots",
+    "question": "Hasil dari (2,4 × 15) + (3/4 × 48) − 12 adalah...",
+    "options": [
+      { "key": "A", "text": "48" },
+      { "key": "B", "text": "54" },
+      { "key": "C", "text": "60" },
+      { "key": "D", "text": "64" },
+      { "key": "E", "text": "72" }
+    ],
+    "answer": "C",
+    "explanation": "Hitung per bagian: 2,4 × 15 = 36; (3/4) × 48 = 3 × 12 = 36. Kemudian 36 + 36 − 12 = 60."
+  },
+  {
+    "id": "tiu-012",
+    "category": "TIU",
+    "subtopic": "Numerik (Deret Angka)",
+    "type": "generated_hots",
+    "question": "Tentukan angka berikutnya dari barisan berikut: 3, 4, 8, 17, 33, 58, ...",
+    "options": [
+      { "key": "A", "text": "83" },
+      { "key": "B", "text": "88" },
+      { "key": "C", "text": "92" },
+      { "key": "D", "text": "94" },
+      { "key": "E", "text": "99" }
+    ],
+    "answer": "D",
+    "explanation": "Selisih antar suku membentuk barisan bilangan kuadrat: 4 − 3 = 1 (1²), 8 − 4 = 4 (2²), 17 − 8 = 9 (3²), 33 − 17 = 16 (4²), 58 − 33 = 25 (5²). Jadi selisih berikutnya adalah 6² = 36, sehingga suku selanjutnya = 58 + 36 = 94."
+  },
+  {
+    "id": "tiu-013",
+    "category": "TIU",
+    "subtopic": "Numerik (Perbandingan Kuantitatif 3 Data)",
+    "type": "generated_hots",
+    "question": "Diketahui tiga nilai kuantitatif: P = 40% dari 150, Q = 3/5 dari 105, dan R = 6/7 × 70. Hubungan yang tepat di antara P, Q, dan R adalah...",
+    "options": [
+      { "key": "A", "text": "P < R < Q" },
+      { "key": "B", "text": "P = R < Q" },
+      { "key": "C", "text": "Q < P = R" },
+      { "key": "D", "text": "R < P < Q" },
+      { "key": "E", "text": "P = Q = R" }
+    ],
+    "answer": "B",
+    "explanation": "Sederhanakan masing-masing: P = 0,4 × 150 = 60; Q = (3/5) × 105 = 3 × 21 = 63; R = (6/7) × 70 = 6 × 10 = 60. Karena 60 = 60 < 63, hubungan yang benar adalah P = R < Q."
+  },
+  {
+    "id": "tiu-014",
+    "category": "TIU",
+    "subtopic": "Numerik (Soal Cerita)",
+    "type": "generated_hots",
+    "question": "Sebuah kendaraan dinas menempuh jarak 180 km dalam waktu 3 jam dengan kecepatan tetap. Berapa waktu yang dibutuhkan untuk menempuh jarak 300 km jika kecepatan rata-ratanya dinaikkan sebesar 25%?",
+    "options": [
+      { "key": "A", "text": "3 jam 30 menit" },
+      { "key": "B", "text": "4 jam" },
+      { "key": "C", "text": "4 jam 30 menit" },
+      { "key": "D", "text": "5 jam" },
+      { "key": "E", "text": "5 jam 20 menit" }
+    ],
+    "answer": "B",
+    "explanation": "Kecepatan awal = 180 ÷ 3 = 60 km/jam. Kenaikan 25% = 0,25 × 60 = 15 km/jam, sehingga kecepatan baru = 75 km/jam. Waktu tempuh untuk 300 km = 300 ÷ 75 = 4 jam. Jebakan opsi D (5 jam) muncul jika peserta lupa menaikkan kecepatan sebesar 25%."
+  },
+  {
+    "id": "tiu-015",
+    "category": "TIU",
+    "subtopic": "Numerik (Soal Cerita)",
+    "type": "generated_hots",
+    "question": "Sebuah toko membeli barang dengan harga modal Rp200.000. Pemilik toko menaikkan harga label sebesar 40% dari modal, lalu memberikan diskon 25% dari harga label saat promo. Berapa keuntungan bersih yang diperoleh toko?",
+    "options": [
+      { "key": "A", "text": "Rp10.000" },
+      { "key": "B", "text": "Rp15.000" },
+      { "key": "C", "text": "Rp20.000" },
+      { "key": "D", "text": "Rp30.000" },
+      { "key": "E", "text": "Rp50.000" }
+    ],
+    "answer": "A",
+    "explanation": "Harga label = Rp200.000 + (40% × Rp200.000) = Rp280.000. Diskon = 25% × Rp280.000 = Rp70.000. Harga jual akhir = Rp280.000 − Rp70.000 = Rp210.000. Keuntungan bersih = Rp210.000 − Rp200.000 = Rp10.000. Jebakan terbesar ada di opsi D (Rp30.000) bila peserta langsung mengurangkan 40% − 25% = 15% dari modal."
+  }
+]
